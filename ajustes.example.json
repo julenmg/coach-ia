@@ -1,0 +1,25 @@
+{
+  "nombre": "Alex",
+  "vars": {
+    "PUBLIC_URL": "",
+    "HR_MAX": "",
+    "TIMEZONE": "Europe/Madrid"
+  },
+  "lugares": {
+    "casa": { "nombre": "Valencia", "lat": 39.47, "lon": -0.38 },
+    "pueblo": { "nombre": "Benasque", "monte": "por el valle", "lat": 42.6, "lon": 0.52 }
+  },
+  "lugar_habitual": "casa",
+  "baloncesto": {
+    "semana": { "lunes": "entreno", "jueves": "entreno", "sabado": "partido_federado" },
+    "hora_entreno": 20
+  },
+  "plan": {
+    "propuesta_diaria": true,
+    "dia_sesion_a": "martes",
+    "inicio": "2027-01-04",
+    "modo": "temporada",
+    "lugar": "casa",
+    "material": null
+  }
+}

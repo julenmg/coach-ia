@@ -1,0 +1,43 @@
+name = "coach-ia"
+main = "src/worker.js"
+compatibility_date = "2025-06-01"
+compatibility_flags = ["nodejs_compat"]   # Buffer, para pasar las fotos a base64
+
+# Cada 10 minutos (hora UTC; da igual para un sondeo periódico)
+[triggers]
+crons = ["*/10 * * * *"]
+
+# Registro de sesiones ya comentadas. Sin id a propósito: Wrangler crea el namespace
+# en el primer despliegue y escribe aquí el id.
+[[kv_namespaces]]
+binding = "COACH_KV"
+
+# Cola de mensajes del chat: junta las fotos de un álbum y los atiende de uno en uno (src/buzon.js)
+[[durable_objects.bindings]]
+name = "BUZON"
+class_name = "Buzon"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Buzon"]
+
+# Fotos de los ejercicios (públicas: Telegram las descarga de aquí la primera vez)
+[assets]
+directory = "./plan/ejercicios"
+
+# Valores por defecto. Los tuyos van en "vars" de privado/ajustes.json, que los sustituye al desplegar.
+# Las claves NO van aquí: van en .env. Tu perfil, en privado/perfil.md (ver README).
+[vars]
+ANTHROPIC_MODEL = "claude-sonnet-5-5"    # o "claude-haiku-5-5" para gastar menos
+PUBLIC_URL = ""                          # https://coach-ia.<tu-subdominio>.workers.dev: de aquí coge Telegram las fotos
+TIMEZONE = "Europe/Madrid"
+HR_MAX = ""                              # tu FC máxima, para las zonas
+MAX_AGE_HOURS = "48"                     # no comenta sesiones más antiguas
+SWIM_WAIT_HOURS = "6"                    # con Polar: cuánto espera la FC del Verity antes de comentar la natación
+POLAR_ONLY_DELAY_HOURS = "0.25"          # margen antes de comentar una sesión solo del Verity
+POLAR_ONLY_NAME = "Baloncesto"           # el modo grabación las guarda como "Otro interior"
+UPLOAD_POLAR_ONLY = "1"                  # "0" para no subir nunca el baloncesto a intervals.icu
+UPLOAD_FALLBACK_HOURS = "3"              # si en este tiempo no llega la copia vía Suunto, la sube el entrenador
+MAX_PER_RUN = "2"
+CHAT_MAX_PER_DAY = "30"                  # tope de preguntas al bot por día
+WRITE_DESCRIPTION = "1"                  # guarda el feedback en la descripción de intervals.icu

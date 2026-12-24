@@ -1,0 +1,14 @@
+node_modules/
+.wrangler/
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.zip
+
+# Lo personal: perfil, ajustes, plan propio y notas
+privado/
+CLAUDE.local.md
+
+# Generado por gen-plan.mjs; puede llevar datos de privado/
+src/plan-datos.js

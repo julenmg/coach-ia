@@ -1,0 +1,629 @@
+{
+ "version": 1,
+ "nota": "Imágenes PNG de 1200×850 en esta carpeta, una por ejercicio. caption: texto listo para Telegram (≤1024 caracteres).",
+ "ejercicios": [
+  {
+   "slug": "sentadilla-goblet",
+   "nombre": "Sentadilla goblet",
+   "grupo": "Fuerza",
+   "alias": [
+    "sentadilla goblet",
+    "goblet",
+    "sentadilla sin peso",
+    "sentadilla con mochila"
+   ],
+   "imagen": "sentadilla-goblet.png",
+   "trabaja": "cuádriceps, glúteos, rodilla y core",
+   "que_es": "Sentadilla sujetando un peso pegado al pecho. Es la forma más fácil de aprender a hacer bien la sentadilla con carga.",
+   "pasos": [
+    "Sujeta una pesa rusa, una mancuerna o una mochila pegada al pecho, con los codos hacia abajo.",
+    "Pies a la anchura de los hombros y puntas un poco hacia fuera.",
+    "Baja en 3 s, como si te sentaras en una silla baja, hasta que los muslos queden paralelos al suelo.",
+    "Sube rápido empujando el suelo."
+   ],
+   "ojo": "Los talones no se levantan y las rodillas van hacia fuera, en la dirección de los pies. Espalda recta y pecho arriba.",
+   "en_casa": "Una mochila con libros o una garrafa.",
+   "caption": "Sentadilla goblet\nTrabaja: cuádriceps, glúteos, rodilla y core\n\nSentadilla sujetando un peso pegado al pecho. Es la forma más fácil de aprender a hacer bien la sentadilla con carga.\n\nCómo se hace:\n1. Sujeta una pesa rusa, una mancuerna o una mochila pegada al pecho, con los codos hacia abajo.\n2. Pies a la anchura de los hombros y puntas un poco hacia fuera.\n3. Baja en 3 s, como si te sentaras en una silla baja, hasta que los muslos queden paralelos al suelo.\n4. Sube rápido empujando el suelo.\n\nOjo: Los talones no se levantan y las rodillas van hacia fuera, en la dirección de los pies. Espalda recta y pecho arriba.\nEn casa: Una mochila con libros o una garrafa."
+  },
+  {
+   "slug": "sentadilla-trasera",
+   "nombre": "Sentadilla trasera (con barra)",
+   "grupo": "Fuerza",
+   "alias": [
+    "sentadilla trasera",
+    "sentadilla con barra",
+    "back squat"
+   ],
+   "imagen": "sentadilla-trasera.png",
+   "trabaja": "cuádriceps, glúteos y core",
+   "que_es": "La sentadilla clásica, con la barra en la espalda. Es el ejercicio principal para ganar fuerza de piernas.",
+   "pasos": [
+    "Barra en la parte alta de la espalda, sobre los trapecios y no sobre el cuello. Manos a los lados.",
+    "Coge aire, aprieta el abdomen y baja con control.",
+    "Baja hasta el paralelo, o un poco más si tu movilidad lo permite.",
+    "Sube empujando el suelo y suelta el aire arriba."
+   ],
+   "ojo": "Rodillas en la dirección de los pies. En este plan nunca se llega al fallo: acaba cada serie pudiendo hacer 2 o 3 más. Las primeras veces, en un rack con seguros.",
+   "en_casa": "Sustitúyela por la sentadilla goblet o el búlgaro con mochila.",
+   "caption": "Sentadilla trasera (con barra)\nTrabaja: cuádriceps, glúteos y core\n\nLa sentadilla clásica, con la barra en la espalda. Es el ejercicio principal para ganar fuerza de piernas.\n\nCómo se hace:\n1. Barra en la parte alta de la espalda, sobre los trapecios y no sobre el cuello. Manos a los lados.\n2. Coge aire, aprieta el abdomen y baja con control.\n3. Baja hasta el paralelo, o un poco más si tu movilidad lo permite.\n4. Sube empujando el suelo y suelta el aire arriba.\n\nOjo: Rodillas en la dirección de los pies. En este plan nunca se llega al fallo: acaba cada serie pudiendo hacer 2 o 3 más. Las primeras veces, en un rack con seguros.\nEn casa: Sustitúyela por la sentadilla goblet o el búlgaro con mochila."
+  },
+  {
+   "slug": "split-squat-bulgaro",
+   "nombre": "Split squat búlgaro",
+   "grupo": "Fuerza",
+   "alias": [
+    "split squat búlgaro",
+    "búlgaro",
+    "bulgaro",
+    "sentadilla búlgara",
+    "búlgaras"
+   ],
+   "imagen": "split-squat-bulgaro.png",
+   "trabaja": "cuádriceps y glúteo de la pierna de delante, estabilidad de rodilla",
+   "que_es": "Una zancada fija con el pie de atrás subido a un banco. Carga sobre todo la pierna de delante y se parece a la postura de frenar en baloncesto.",
+   "pasos": [
+    "De espaldas a un banco o una silla, apoya encima el empeine (los cordones) de un pie.",
+    "Adelanta el otro pie un paso largo.",
+    "Baja en vertical hasta que la rodilla de atrás casi toque el suelo.",
+    "Sube empujando con el talón de delante. Haz todas las repeticiones con una pierna y luego cambia."
+   ],
+   "ojo": "La rodilla de delante apunta al segundo o tercer dedo, sin irse hacia dentro, y la cadera no se cae hacia un lado. Empieza sin peso: cuesta más de lo que parece.",
+   "en_casa": "Pie de atrás en el sofá o en una silla, con mochila a la espalda si quieres más carga.",
+   "caption": "Split squat búlgaro\nTrabaja: cuádriceps y glúteo de la pierna de delante, estabilidad de rodilla\n\nUna zancada fija con el pie de atrás subido a un banco. Carga sobre todo la pierna de delante y se parece a la postura de frenar en baloncesto.\n\nCómo se hace:\n1. De espaldas a un banco o una silla, apoya encima el empeine (los cordones) de un pie.\n2. Adelanta el otro pie un paso largo.\n3. Baja en vertical hasta que la rodilla de atrás casi toque el suelo.\n4. Sube empujando con el talón de delante. Haz todas las repeticiones con una pierna y luego cambia.\n\nOjo: La rodilla de delante apunta al segundo o tercer dedo, sin irse hacia dentro, y la cadera no se cae hacia un lado. Empieza sin peso: cuesta más de lo que parece.\nEn casa: Pie de atrás en el sofá o en una silla, con mochila a la espalda si quieres más carga."
+  },
+  {
+   "slug": "peso-muerto-rumano",
+   "nombre": "Peso muerto rumano",
+   "grupo": "Fuerza",
+   "alias": [
+    "peso muerto rumano",
+    "romanian deadlift",
+    "rdl"
+   ],
+   "imagen": "peso-muerto-rumano.png",
+   "trabaja": "isquiotibiales, glúteos y espalda baja",
+   "que_es": "Inclinar el tronco llevando la cadera atrás, con peso en las manos. Fortalece la parte de atrás del muslo, la que se resiente en frenadas y sprints.",
+   "pasos": [
+    "De pie, con barra o mancuernas delante de los muslos y las rodillas un poco flexionadas.",
+    "Lleva la cadera hacia atrás (como para cerrar una puerta con el culo), bajando el peso pegado a las piernas.",
+    "Para cuando notes los isquios tirantes, normalmente con el peso por debajo de las rodillas.",
+    "Sube apretando los glúteos."
+   ],
+   "ojo": "Espalda recta en todo momento: si se redondea, has bajado demasiado. No es una sentadilla, así que las rodillas casi no se doblan más.",
+   "en_casa": "Hazlo a una pierna con una mochila.",
+   "caption": "Peso muerto rumano\nTrabaja: isquiotibiales, glúteos y espalda baja\n\nInclinar el tronco llevando la cadera atrás, con peso en las manos. Fortalece la parte de atrás del muslo, la que se resiente en frenadas y sprints.\n\nCómo se hace:\n1. De pie, con barra o mancuernas delante de los muslos y las rodillas un poco flexionadas.\n2. Lleva la cadera hacia atrás (como para cerrar una puerta con el culo), bajando el peso pegado a las piernas.\n3. Para cuando notes los isquios tirantes, normalmente con el peso por debajo de las rodillas.\n4. Sube apretando los glúteos.\n\nOjo: Espalda recta en todo momento: si se redondea, has bajado demasiado. No es una sentadilla, así que las rodillas casi no se doblan más.\nEn casa: Hazlo a una pierna con una mochila."
+  },
+  {
+   "slug": "peso-muerto-rumano-una-pierna",
+   "nombre": "Peso muerto rumano a una pierna",
+   "grupo": "Fuerza",
+   "alias": [
+    "peso muerto rumano a una pierna",
+    "rdl a una pierna"
+   ],
+   "imagen": "peso-muerto-rumano-una-pierna.png",
+   "trabaja": "isquiotibiales, glúteo y equilibrio (versión sin gimnasio)",
+   "que_es": "El peso muerto rumano sobre una sola pierna. Necesita poco peso y además trabaja el equilibrio.",
+   "pasos": [
+    "De pie sobre una pierna, con la rodilla algo flexionada y la mochila en la mano.",
+    "Inclínate con la espalda recta mientras la otra pierna sube hacia atrás, en línea con el tronco.",
+    "Baja hasta que el tronco quede casi horizontal o notes tirantes los isquios.",
+    "Vuelve apretando el glúteo de la pierna de apoyo."
+   ],
+   "ojo": "La cadera no se abre hacia un lado: las dos caderas miran al suelo. Si pierdes el equilibrio, apoya un dedo en la pared.",
+   "en_casa": null,
+   "caption": "Peso muerto rumano a una pierna\nTrabaja: isquiotibiales, glúteo y equilibrio (versión sin gimnasio)\n\nEl peso muerto rumano sobre una sola pierna. Necesita poco peso y además trabaja el equilibrio.\n\nCómo se hace:\n1. De pie sobre una pierna, con la rodilla algo flexionada y la mochila en la mano.\n2. Inclínate con la espalda recta mientras la otra pierna sube hacia atrás, en línea con el tronco.\n3. Baja hasta que el tronco quede casi horizontal o notes tirantes los isquios.\n4. Vuelve apretando el glúteo de la pierna de apoyo.\n\nOjo: La cadera no se abre hacia un lado: las dos caderas miran al suelo. Si pierdes el equilibrio, apoya un dedo en la pared."
+  },
+  {
+   "slug": "nordico",
+   "nombre": "Curl nórdico",
+   "grupo": "Fuerza",
+   "alias": [
+    "nórdico",
+    "nordico",
+    "nórdico excéntrico",
+    "nórdico completo",
+    "curl nórdico"
+   ],
+   "imagen": "nordico.png",
+   "trabaja": "isquiotibiales (parte de atrás del muslo); protege de tirones",
+   "que_es": "De rodillas y con los tobillos sujetos, te dejas caer hacia delante frenando con la parte de atrás de los muslos. Es de los ejercicios con más respaldo para prevenir lesiones de isquios.",
+   "pasos": [
+    "Cojín bajo las rodillas y tobillos enganchados bajo un sofá pesado, o sujetos por alguien.",
+    "Con el cuerpo recto de rodillas a cabeza, déjate caer hacia delante muy despacio, en 4–6 s.",
+    "Cuando ya no puedas frenar, cae sobre las manos como en una flexión.",
+    "Vuelve arriba empujando con los brazos: la subida no es el ejercicio."
+   ],
+   "ojo": "No dobles la cadera: el cuerpo va recto como una tabla. Al principio solo bajarás unos centímetros, y es normal. Da muchas agujetas, así que empieza con pocas repeticiones.",
+   "en_casa": "Pies bajo el sofá y un cojín bajo las rodillas.",
+   "caption": "Curl nórdico\nTrabaja: isquiotibiales (parte de atrás del muslo); protege de tirones\n\nDe rodillas y con los tobillos sujetos, te dejas caer hacia delante frenando con la parte de atrás de los muslos. Es de los ejercicios con más respaldo para prevenir lesiones de isquios.\n\nCómo se hace:\n1. Cojín bajo las rodillas y tobillos enganchados bajo un sofá pesado, o sujetos por alguien.\n2. Con el cuerpo recto de rodillas a cabeza, déjate caer hacia delante muy despacio, en 4–6 s.\n3. Cuando ya no puedas frenar, cae sobre las manos como en una flexión.\n4. Vuelve arriba empujando con los brazos: la subida no es el ejercicio.\n\nOjo: No dobles la cadera: el cuerpo va recto como una tabla. Al principio solo bajarás unos centímetros, y es normal. Da muchas agujetas, así que empieza con pocas repeticiones.\nEn casa: Pies bajo el sofá y un cojín bajo las rodillas."
+  },
+  {
+   "slug": "hip-thrust",
+   "nombre": "Hip thrust",
+   "grupo": "Fuerza",
+   "alias": [
+    "hip thrust",
+    "hip thrust con barra",
+    "empuje de cadera"
+   ],
+   "imagen": "hip-thrust.png",
+   "trabaja": "glúteos (el motor del salto)",
+   "que_es": "Elevar la cadera con la parte alta de la espalda apoyada en un banco. Es el ejercicio que más carga los glúteos, el gran motor del salto.",
+   "pasos": [
+    "Siéntate en el suelo con la parte alta de la espalda (justo bajo los omóplatos) apoyada en un banco o en el sofá.",
+    "Pon la barra o el peso sobre la cadera, con una toalla debajo, y apoya los pies a la anchura de la cadera.",
+    "Empuja con los talones hasta que hombros, cadera y rodillas queden en línea, con las rodillas a 90°.",
+    "Aprieta los glúteos 1 s arriba y baja controlado."
+   ],
+   "ojo": "Barbilla recogida, mirando al frente. El movimiento sale de la cadera: no arquees la zona lumbar para subir más.",
+   "en_casa": "Mochila cargada sobre la cadera, o a una pierna sin peso.",
+   "caption": "Hip thrust\nTrabaja: glúteos (el motor del salto)\n\nElevar la cadera con la parte alta de la espalda apoyada en un banco. Es el ejercicio que más carga los glúteos, el gran motor del salto.\n\nCómo se hace:\n1. Siéntate en el suelo con la parte alta de la espalda (justo bajo los omóplatos) apoyada en un banco o en el sofá.\n2. Pon la barra o el peso sobre la cadera, con una toalla debajo, y apoya los pies a la anchura de la cadera.\n3. Empuja con los talones hasta que hombros, cadera y rodillas queden en línea, con las rodillas a 90°.\n4. Aprieta los glúteos 1 s arriba y baja controlado.\n\nOjo: Barbilla recogida, mirando al frente. El movimiento sale de la cadera: no arquees la zona lumbar para subir más.\nEn casa: Mochila cargada sobre la cadera, o a una pierna sin peso."
+  },
+  {
+   "slug": "puente-gluteo-una-pierna",
+   "nombre": "Puente de glúteo a una pierna",
+   "grupo": "Fuerza",
+   "alias": [
+    "puente de glúteo a una pierna",
+    "puente de glúteo unilateral",
+    "puente de glúteo"
+   ],
+   "imagen": "puente-gluteo-una-pierna.png",
+   "trabaja": "glúteo e isquios; evita que la rodilla se vaya hacia dentro al caer",
+   "que_es": "Elevar la cadera tumbado boca arriba, apoyado en una sola pierna. Activa el glúteo para que la rodilla no se vaya hacia dentro al caer de un salto.",
+   "pasos": [
+    "Boca arriba, con una pierna flexionada y el pie en el suelo, y la otra estirada.",
+    "Empuja el suelo con el talón y sube la cadera.",
+    "Arriba, hombro, cadera y rodilla en línea. Aguanta 1 s.",
+    "Baja despacio y repite. Después, la otra pierna."
+   ],
+   "ojo": "La cadera no se inclina hacia el lado de la pierna que está en el aire. Si lo notas en el isquio en vez de en el glúteo, acerca el pie a la cadera.",
+   "en_casa": null,
+   "caption": "Puente de glúteo a una pierna\nTrabaja: glúteo e isquios; evita que la rodilla se vaya hacia dentro al caer\n\nElevar la cadera tumbado boca arriba, apoyado en una sola pierna. Activa el glúteo para que la rodilla no se vaya hacia dentro al caer de un salto.\n\nCómo se hace:\n1. Boca arriba, con una pierna flexionada y el pie en el suelo, y la otra estirada.\n2. Empuja el suelo con el talón y sube la cadera.\n3. Arriba, hombro, cadera y rodilla en línea. Aguanta 1 s.\n4. Baja despacio y repite. Después, la otra pierna.\n\nOjo: La cadera no se inclina hacia el lado de la pierna que está en el aire. Si lo notas en el isquio en vez de en el glúteo, acerca el pie a la cadera."
+  },
+  {
+   "slug": "step-up-excentrico",
+   "nombre": "Step-up excéntrico",
+   "grupo": "Fuerza",
+   "alias": [
+    "step-up excéntrico",
+    "step up",
+    "bajada de escalón"
+   ],
+   "imagen": "step-up-excentrico.png",
+   "trabaja": "cuádriceps y control de la rodilla al frenar",
+   "que_es": "Bajar de un escalón con una sola pierna y muy despacio. Enseña a la rodilla a frenar con control, como al aterrizar.",
+   "pasos": [
+    "Busca un escalón o una caja firme de 20–30 cm y sube con las dos piernas.",
+    "Quédate sobre una pierna y baja la otra hacia el suelo contando 4 s.",
+    "Roza el suelo con el talón de la pierna libre, sin apoyar el peso.",
+    "Vuelve a subir con las dos piernas y repite."
+   ],
+   "ojo": "La rodilla de la pierna de apoyo no se va hacia dentro. Si tiembla o se te hunde hacia dentro, usa un escalón más bajo.",
+   "en_casa": "Un escalón de la escalera.",
+   "caption": "Step-up excéntrico\nTrabaja: cuádriceps y control de la rodilla al frenar\n\nBajar de un escalón con una sola pierna y muy despacio. Enseña a la rodilla a frenar con control, como al aterrizar.\n\nCómo se hace:\n1. Busca un escalón o una caja firme de 20–30 cm y sube con las dos piernas.\n2. Quédate sobre una pierna y baja la otra hacia el suelo contando 4 s.\n3. Roza el suelo con el talón de la pierna libre, sin apoyar el peso.\n4. Vuelve a subir con las dos piernas y repite.\n\nOjo: La rodilla de la pierna de apoyo no se va hacia dentro. Si tiembla o se te hunde hacia dentro, usa un escalón más bajo.\nEn casa: Un escalón de la escalera."
+  },
+  {
+   "slug": "pistol-squat",
+   "nombre": "Pistol squat (sentadilla a una pierna)",
+   "grupo": "Fuerza",
+   "alias": [
+    "pistol squat",
+    "pistol",
+    "sentadilla a una pierna"
+   ],
+   "imagen": "pistol-squat.png",
+   "trabaja": "cuádriceps, tobillo y control de cadera",
+   "que_es": "Sentadilla completa sobre una pierna, con la otra estirada delante. Exige fuerza, movilidad de tobillo y equilibrio.",
+   "pasos": [
+    "Empieza agarrado a un poste, al marco de una puerta o a una banda.",
+    "Sobre una pierna, estira la otra hacia delante y lleva los brazos al frente.",
+    "Baja despacio todo lo que puedas controlar, con el talón en el suelo.",
+    "Sube empujando con el talón. Ve soltando la ayuda poco a poco."
+   ],
+   "ojo": "La rodilla sigue la dirección del pie. Si se te levanta el talón, trabaja antes la movilidad de tobillo. Añade peso solo cuando lo hagas sin ayuda y con buena técnica.",
+   "en_casa": "Agárrate al marco de una puerta.",
+   "caption": "Pistol squat (sentadilla a una pierna)\nTrabaja: cuádriceps, tobillo y control de cadera\n\nSentadilla completa sobre una pierna, con la otra estirada delante. Exige fuerza, movilidad de tobillo y equilibrio.\n\nCómo se hace:\n1. Empieza agarrado a un poste, al marco de una puerta o a una banda.\n2. Sobre una pierna, estira la otra hacia delante y lleva los brazos al frente.\n3. Baja despacio todo lo que puedas controlar, con el talón en el suelo.\n4. Sube empujando con el talón. Ve soltando la ayuda poco a poco.\n\nOjo: La rodilla sigue la dirección del pie. Si se te levanta el talón, trabaja antes la movilidad de tobillo. Añade peso solo cuando lo hagas sin ayuda y con buena técnica.\nEn casa: Agárrate al marco de una puerta."
+  },
+  {
+   "slug": "jump-squat",
+   "nombre": "Jump squat (sentadilla con salto)",
+   "grupo": "Saltos",
+   "alias": [
+    "jump squat",
+    "sentadilla con salto"
+   ],
+   "imagen": "jump-squat.png",
+   "trabaja": "potencia de salto",
+   "que_es": "Media sentadilla seguida de un salto, con poco peso. Une la fuerza con la velocidad.",
+   "pasos": [
+    "Mancuernas ligeras a los lados, o sin peso.",
+    "Baja hasta media sentadilla, no más.",
+    "Salta lo más alto que puedas extendiendo cadera, rodillas y tobillos.",
+    "Cae suave y enlaza la siguiente sin pausa."
+   ],
+   "ojo": "Peso bajo: con barra, como mucho el 20 % de lo que mueves en sentadilla, y siempre pegada a la espalda. Si empiezas a saltar menos, para la serie.",
+   "en_casa": "Sin peso o con una mochila ligera bien ajustada.",
+   "caption": "Jump squat (sentadilla con salto)\nTrabaja: potencia de salto\n\nMedia sentadilla seguida de un salto, con poco peso. Une la fuerza con la velocidad.\n\nCómo se hace:\n1. Mancuernas ligeras a los lados, o sin peso.\n2. Baja hasta media sentadilla, no más.\n3. Salta lo más alto que puedas extendiendo cadera, rodillas y tobillos.\n4. Cae suave y enlaza la siguiente sin pausa.\n\nOjo: Peso bajo: con barra, como mucho el 20 % de lo que mueves en sentadilla, y siempre pegada a la espalda. Si empiezas a saltar menos, para la serie.\nEn casa: Sin peso o con una mochila ligera bien ajustada."
+  },
+  {
+   "slug": "salto-a-caja",
+   "nombre": "Salto a caja baja",
+   "grupo": "Saltos",
+   "alias": [
+    "salto a caja",
+    "salto a caja baja",
+    "box jump"
+   ],
+   "imagen": "salto-a-caja.png",
+   "trabaja": "potencia de salto y aprender a caer bien",
+   "que_es": "Saltar a una caja baja y caer encima. Más que la altura, entrena a aterrizar bien.",
+   "pasos": [
+    "Ponte delante de una caja, un banco o un escalón firme de unos 30 cm.",
+    "Baja un poco y lleva los brazos atrás.",
+    "Salta lanzando los brazos arriba.",
+    "Cae sobre la caja con los dos pies, en media sentadilla y sin ruido. Bájate andando."
+   ],
+   "ojo": "Rodillas alineadas con los pies al caer. Bajar saltando de la caja no forma parte del ejercicio. Pocas repeticiones y bien descansado.",
+   "en_casa": "Un escalón o un banco firme que no se mueva.",
+   "caption": "Salto a caja baja\nTrabaja: potencia de salto y aprender a caer bien\n\nSaltar a una caja baja y caer encima. Más que la altura, entrena a aterrizar bien.\n\nCómo se hace:\n1. Ponte delante de una caja, un banco o un escalón firme de unos 30 cm.\n2. Baja un poco y lleva los brazos atrás.\n3. Salta lanzando los brazos arriba.\n4. Cae sobre la caja con los dos pies, en media sentadilla y sin ruido. Bájate andando.\n\nOjo: Rodillas alineadas con los pies al caer. Bajar saltando de la caja no forma parte del ejercicio. Pocas repeticiones y bien descansado.\nEn casa: Un escalón o un banco firme que no se mueva."
+  },
+  {
+   "slug": "single-leg-hop-landing",
+   "nombre": "Salto a una pierna con aterrizaje (hop landing)",
+   "grupo": "Saltos",
+   "alias": [
+    "single-leg hop landing",
+    "hop landing",
+    "salto a una pierna con aterrizaje"
+   ],
+   "imagen": "single-leg-hop-landing.png",
+   "trabaja": "tobillo, rodilla y equilibrio sobre una pierna",
+   "que_es": "Saltar hacia delante con una pierna y caer con la misma, aguantando quieto. Enseña al tobillo y a la rodilla a absorber el golpe.",
+   "pasos": [
+    "De pie sobre una pierna, con la rodilla algo flexionada.",
+    "Salta un poco hacia delante con esa pierna.",
+    "Cae con la misma pierna y aguanta 2–3 s sin mover el pie.",
+    "Vuelve andando y repite. Después, la otra pierna."
+   ],
+   "ojo": "La rodilla no se va hacia dentro al caer. Si se te dobla el tobillo o no aguantas quieto, salta más corto.",
+   "en_casa": null,
+   "caption": "Salto a una pierna con aterrizaje (hop landing)\nTrabaja: tobillo, rodilla y equilibrio sobre una pierna\n\nSaltar hacia delante con una pierna y caer con la misma, aguantando quieto. Enseña al tobillo y a la rodilla a absorber el golpe.\n\nCómo se hace:\n1. De pie sobre una pierna, con la rodilla algo flexionada.\n2. Salta un poco hacia delante con esa pierna.\n3. Cae con la misma pierna y aguanta 2–3 s sin mover el pie.\n4. Vuelve andando y repite. Después, la otra pierna.\n\nOjo: La rodilla no se va hacia dentro al caer. Si se te dobla el tobillo o no aguantas quieto, salta más corto."
+  },
+  {
+   "slug": "hop-for-distance",
+   "nombre": "Salto a una pierna a máxima distancia",
+   "grupo": "Saltos",
+   "alias": [
+    "hop for distance",
+    "salto a una pierna a distancia"
+   ],
+   "imagen": "hop-for-distance.png",
+   "trabaja": "tobillo, rodilla y equilibrio sobre una pierna",
+   "que_es": "La versión de potencia del anterior: saltar con una pierna lo más lejos posible y caer estable, sin moverte.",
+   "pasos": [
+    "Sobre una pierna, rodilla algo flexionada y brazos atrás.",
+    "Salta lo más lejos que puedas con esa pierna, ayudándote de los brazos.",
+    "Cae con la misma pierna, estable y sin pasos de más.",
+    "Marca dónde caes e intenta superarlo otro día."
+   ],
+   "ojo": "Solo con las piernas frescas y al principio de la sesión. Si no consigues caer estable, salta menos.",
+   "en_casa": null,
+   "caption": "Salto a una pierna a máxima distancia\nTrabaja: tobillo, rodilla y equilibrio sobre una pierna\n\nLa versión de potencia del anterior: saltar con una pierna lo más lejos posible y caer estable, sin moverte.\n\nCómo se hace:\n1. Sobre una pierna, rodilla algo flexionada y brazos atrás.\n2. Salta lo más lejos que puedas con esa pierna, ayudándote de los brazos.\n3. Cae con la misma pierna, estable y sin pasos de más.\n4. Marca dónde caes e intenta superarlo otro día.\n\nOjo: Solo con las piernas frescas y al principio de la sesión. Si no consigues caer estable, salta menos."
+  },
+  {
+   "slug": "depth-jump",
+   "nombre": "Depth jump (salto tras caída)",
+   "grupo": "Saltos",
+   "alias": [
+    "depth jump",
+    "salto tras caída",
+    "salto en profundidad"
+   ],
+   "imagen": "depth-jump.png",
+   "trabaja": "reactividad: tendón de Aquiles, rotuliano y potencia",
+   "que_es": "Dejarse caer de una caja y rebotar hacia arriba al instante. Entrena la elasticidad de tendones y músculos. Es pliometría intensa.",
+   "pasos": [
+    "De pie en el borde de una caja de 30–40 cm.",
+    "Da un paso al vacío: déjate caer, no saltes desde la caja.",
+    "Cae con los dos pies y despega al momento, con el contacto más corto posible.",
+    "Salta en vertical con los brazos arriba y cae suave."
+   ],
+   "ojo": "Nunca cansado. Si el contacto con el suelo se alarga o caes haciendo ruido, para la serie. En temporada, la caja no pasa de 40 cm.",
+   "en_casa": null,
+   "caption": "Depth jump (salto tras caída)\nTrabaja: reactividad: tendón de Aquiles, rotuliano y potencia\n\nDejarse caer de una caja y rebotar hacia arriba al instante. Entrena la elasticidad de tendones y músculos. Es pliometría intensa.\n\nCómo se hace:\n1. De pie en el borde de una caja de 30–40 cm.\n2. Da un paso al vacío: déjate caer, no saltes desde la caja.\n3. Cae con los dos pies y despega al momento, con el contacto más corto posible.\n4. Salta en vertical con los brazos arriba y cae suave.\n\nOjo: Nunca cansado. Si el contacto con el suelo se alarga o caes haciendo ruido, para la serie. En temporada, la caja no pasa de 40 cm."
+  },
+  {
+   "slug": "salto-vertical-cmj",
+   "nombre": "Salto vertical máximo (CMJ)",
+   "grupo": "Saltos",
+   "alias": [
+    "salto vertical máximo",
+    "cmj",
+    "salto vertical"
+   ],
+   "imagen": "salto-vertical-cmj.png",
+   "trabaja": "potencia de salto de toda la pierna",
+   "que_es": "El salto vertical de toda la vida: bajas rápido y saltas sin pausa. También sirve de test para ver cómo progresas.",
+   "pasos": [
+    "De pie, con los pies a la anchura de la cadera.",
+    "Baja rápido flexionando rodillas y cadera, con los brazos atrás.",
+    "Sin pararte abajo, estira todo de golpe y lanza los brazos arriba.",
+    "Cae suave sobre la parte delantera del pie y amortigua."
+   ],
+   "ojo": "Pocas repeticiones, con intención máxima y descansando del todo. Para medirlo, salta junto a una pared y marca con los dedos.",
+   "en_casa": null,
+   "caption": "Salto vertical máximo (CMJ)\nTrabaja: potencia de salto de toda la pierna\n\nEl salto vertical de toda la vida: bajas rápido y saltas sin pausa. También sirve de test para ver cómo progresas.\n\nCómo se hace:\n1. De pie, con los pies a la anchura de la cadera.\n2. Baja rápido flexionando rodillas y cadera, con los brazos atrás.\n3. Sin pararte abajo, estira todo de golpe y lanza los brazos arriba.\n4. Cae suave sobre la parte delantera del pie y amortigua.\n\nOjo: Pocas repeticiones, con intención máxima y descansando del todo. Para medirlo, salta junto a una pared y marca con los dedos."
+  },
+  {
+   "slug": "salto-con-carrera",
+   "nombre": "Salto con carrera (approach jump)",
+   "grupo": "Saltos",
+   "alias": [
+    "salto con carrera",
+    "approach jump"
+   ],
+   "imagen": "salto-con-carrera.png",
+   "trabaja": "potencia de salto en carrera, como al ir a por un rebote",
+   "que_es": "Salto vertical después de dos o tres pasos de carrera, como al ir a por un rebote o un tapón.",
+   "pasos": [
+    "Da 2 o 3 pasos de carrera, el último más largo.",
+    "Apoya los dos pies casi a la vez, baja la cadera y lleva los brazos atrás.",
+    "Convierte la velocidad en altura: salta lanzando los brazos arriba.",
+    "Cae con los dos pies y amortigua."
+   ],
+   "ojo": "La carrera es corta y controlada, no un sprint. Rodillas alineadas al clavar los pies.",
+   "en_casa": null,
+   "caption": "Salto con carrera (approach jump)\nTrabaja: potencia de salto en carrera, como al ir a por un rebote\n\nSalto vertical después de dos o tres pasos de carrera, como al ir a por un rebote o un tapón.\n\nCómo se hace:\n1. Da 2 o 3 pasos de carrera, el último más largo.\n2. Apoya los dos pies casi a la vez, baja la cadera y lleva los brazos atrás.\n3. Convierte la velocidad en altura: salta lanzando los brazos arriba.\n4. Cae con los dos pies y amortigua.\n\nOjo: La carrera es corta y controlada, no un sprint. Rodillas alineadas al clavar los pies."
+  },
+  {
+   "slug": "broad-jump",
+   "nombre": "Salto horizontal (broad jump)",
+   "grupo": "Saltos",
+   "alias": [
+    "broad jump",
+    "salto horizontal",
+    "broad jump triple"
+   ],
+   "imagen": "broad-jump.png",
+   "trabaja": "potencia de cadera y piernas",
+   "que_es": "Salto hacia delante con los pies juntos, lo más lejos posible.",
+   "pasos": [
+    "Pies a la anchura de la cadera, en semiflexión y con los brazos atrás.",
+    "Lanza los brazos adelante y arriba y salta hacia delante.",
+    "Aterriza con los dos pies a la vez, en sentadilla.",
+    "Quédate clavado, sin dar pasos, y marca la distancia."
+   ],
+   "ojo": "Si das pasos al caer, salta menos lejos. Necesitas espacio y un suelo que no resbale. El triple son tres saltos seguidos encadenados.",
+   "en_casa": null,
+   "caption": "Salto horizontal (broad jump)\nTrabaja: potencia de cadera y piernas\n\nSalto hacia delante con los pies juntos, lo más lejos posible.\n\nCómo se hace:\n1. Pies a la anchura de la cadera, en semiflexión y con los brazos atrás.\n2. Lanza los brazos adelante y arriba y salta hacia delante.\n3. Aterriza con los dos pies a la vez, en sentadilla.\n4. Quédate clavado, sin dar pasos, y marca la distancia.\n\nOjo: Si das pasos al caer, salta menos lejos. Necesitas espacio y un suelo que no resbale. El triple son tres saltos seguidos encadenados."
+  },
+  {
+   "slug": "pogos",
+   "nombre": "Pogos (saltitos de tobillo)",
+   "grupo": "Saltos",
+   "alias": [
+    "pogos",
+    "saltitos de tobillo"
+   ],
+   "imagen": "pogos.png",
+   "trabaja": "rigidez y reactividad del tobillo y el tendón de Aquiles",
+   "que_es": "Saltitos rápidos y bajos sobre la punta de los pies, con las rodillas casi rectas. Preparan los tobillos y los tendones de Aquiles.",
+   "pasos": [
+    "De puntillas, con las rodillas casi rectas.",
+    "Bota en el sitio rebotando con los tobillos, como una pelota.",
+    "Que el contacto con el suelo sea muy corto: los talones no llegan a tocar.",
+    "Como calentamiento, 2 series de 15."
+   ],
+   "ojo": "Salta poco, unos centímetros. El rebote sale del tobillo, no de doblar las rodillas.",
+   "en_casa": null,
+   "caption": "Pogos (saltitos de tobillo)\nTrabaja: rigidez y reactividad del tobillo y el tendón de Aquiles\n\nSaltitos rápidos y bajos sobre la punta de los pies, con las rodillas casi rectas. Preparan los tobillos y los tendones de Aquiles.\n\nCómo se hace:\n1. De puntillas, con las rodillas casi rectas.\n2. Bota en el sitio rebotando con los tobillos, como una pelota.\n3. Que el contacto con el suelo sea muy corto: los talones no llegan a tocar.\n4. Como calentamiento, 2 series de 15.\n\nOjo: Salta poco, unos centímetros. El rebote sale del tobillo, no de doblar las rodillas."
+  },
+  {
+   "slug": "lateral-bound",
+   "nombre": "Salto lateral (lateral bound)",
+   "grupo": "Saltos",
+   "alias": [
+    "lateral bound",
+    "salto lateral",
+    "lateral bound reactivo"
+   ],
+   "imagen": "lateral-bound.png",
+   "trabaja": "potencia lateral, glúteo medio y tobillo (vista de frente)",
+   "que_es": "Salto lateral de un pie al otro, lo más lejos posible. Trabaja la potencia lateral y el glúteo medio, clave para defender y cambiar de dirección.",
+   "pasos": [
+    "Apóyate sobre un pie, con la cadera algo baja.",
+    "Empuja y salta hacia el lado del otro pie, lo más lejos que puedas.",
+    "Cae sobre el pie contrario y aguanta 2 s sin dar pasos.",
+    "Salta de vuelta al otro lado."
+   ],
+   "ojo": "Al caer, la rodilla queda encima del pie, sin irse hacia dentro. Si resbalas o das pasos, salta menos.",
+   "en_casa": null,
+   "caption": "Salto lateral (lateral bound)\nTrabaja: potencia lateral, glúteo medio y tobillo (vista de frente)\n\nSalto lateral de un pie al otro, lo más lejos posible. Trabaja la potencia lateral y el glúteo medio, clave para defender y cambiar de dirección.\n\nCómo se hace:\n1. Apóyate sobre un pie, con la cadera algo baja.\n2. Empuja y salta hacia el lado del otro pie, lo más lejos que puedas.\n3. Cae sobre el pie contrario y aguanta 2 s sin dar pasos.\n4. Salta de vuelta al otro lado.\n\nOjo: Al caer, la rodilla queda encima del pie, sin irse hacia dentro. Si resbalas o das pasos, salta menos."
+  },
+  {
+   "slug": "frenada-pivote",
+   "nombre": "Frenada y pivote reactivo",
+   "grupo": "Saltos",
+   "alias": [
+    "frenada y pivote",
+    "frenada + pivote reactivo",
+    "frenada con pivote reactivo"
+   ],
+   "imagen": "frenada-pivote.png",
+   "trabaja": "tobillo y rodilla en el gesto de baloncesto",
+   "que_es": "Sprint corto, frenada y pivote hacia un lado elegido al azar. Es el gesto de baloncesto que más castiga tobillos y rodillas, entrenado con control.",
+   "pasos": [
+    "Sprint de 5 o 6 pasos.",
+    "Frena en dos apoyos, con la cadera baja y el peso atrás.",
+    "A la señal de alguien, o eligiendo tú al azar, pivota sobre un pie hacia un lado.",
+    "Sal en sprint o salta."
+   ],
+   "ojo": "Solo en el bloque final y con pista o mucho espacio. La rodilla del pie de pivote no se va hacia dentro.",
+   "en_casa": null,
+   "caption": "Frenada y pivote reactivo\nTrabaja: tobillo y rodilla en el gesto de baloncesto\n\nSprint corto, frenada y pivote hacia un lado elegido al azar. Es el gesto de baloncesto que más castiga tobillos y rodillas, entrenado con control.\n\nCómo se hace:\n1. Sprint de 5 o 6 pasos.\n2. Frena en dos apoyos, con la cadera baja y el peso atrás.\n3. A la señal de alguien, o eligiendo tú al azar, pivota sobre un pie hacia un lado.\n4. Sal en sprint o salta.\n\nOjo: Solo en el bloque final y con pista o mucho espacio. La rodilla del pie de pivote no se va hacia dentro."
+  },
+  {
+   "slug": "elevacion-talon-una-pierna",
+   "nombre": "Elevación de talón a una pierna",
+   "grupo": "Tendones y tobillo",
+   "alias": [
+    "elevación de talón a una pierna",
+    "elevación de talón",
+    "calf raise",
+    "gemelo",
+    "calf raises excéntrico"
+   ],
+   "imagen": "elevacion-talon-una-pierna.png",
+   "trabaja": "gemelo, sóleo y tendón de Aquiles",
+   "que_es": "Subir de puntillas sobre una pierna en un escalón y bajar muy despacio. Es el ejercicio clave para el tendón de Aquiles.",
+   "pasos": [
+    "Punta de un pie en el borde de un escalón y el talón por debajo. La mano, en la pared, solo para el equilibrio.",
+    "Sube de puntillas en 1 s, todo lo que puedas.",
+    "Baja en 3–4 s hasta notar el estiramiento del gemelo.",
+    "Repite sin rebotar abajo. Después, la otra pierna."
+   ],
+   "ojo": "Con la rodilla un poco flexionada trabaja más el sóleo. Para progresar, primero una mochila y después una mancuerna.",
+   "en_casa": "Un escalón de la escalera.",
+   "caption": "Elevación de talón a una pierna\nTrabaja: gemelo, sóleo y tendón de Aquiles\n\nSubir de puntillas sobre una pierna en un escalón y bajar muy despacio. Es el ejercicio clave para el tendón de Aquiles.\n\nCómo se hace:\n1. Punta de un pie en el borde de un escalón y el talón por debajo. La mano, en la pared, solo para el equilibrio.\n2. Sube de puntillas en 1 s, todo lo que puedas.\n3. Baja en 3–4 s hasta notar el estiramiento del gemelo.\n4. Repite sin rebotar abajo. Después, la otra pierna.\n\nOjo: Con la rodilla un poco flexionada trabaja más el sóleo. Para progresar, primero una mochila y después una mancuerna.\nEn casa: Un escalón de la escalera."
+  },
+  {
+   "slug": "tibial-raises",
+   "nombre": "Elevación de puntas contra la pared (tibial raises)",
+   "grupo": "Tendones y tobillo",
+   "alias": [
+    "tibial raises",
+    "elevación de puntas",
+    "tibiales"
+   ],
+   "imagen": "tibial-raises.png",
+   "trabaja": "tibial anterior (la espinilla); controla el tobillo al caer",
+   "que_es": "Levantar las puntas de los pies con la espalda apoyada en la pared. Fortalece la espinilla, que controla el pie al aterrizar.",
+   "pasos": [
+    "Espalda y glúteos contra la pared, talones a unos 30 cm de ella y piernas rectas.",
+    "Levanta las puntas de los pies todo lo que puedas.",
+    "Aguanta 1 s arriba y baja controlado.",
+    "Repite sin mover los talones."
+   ],
+   "ojo": "Lo notarás en la espinilla, justo debajo de la rodilla. Para hacerlo más difícil, aleja los talones de la pared o pon una mochila sobre los pies.",
+   "en_casa": null,
+   "caption": "Elevación de puntas contra la pared (tibial raises)\nTrabaja: tibial anterior (la espinilla); controla el tobillo al caer\n\nLevantar las puntas de los pies con la espalda apoyada en la pared. Fortalece la espinilla, que controla el pie al aterrizar.\n\nCómo se hace:\n1. Espalda y glúteos contra la pared, talones a unos 30 cm de ella y piernas rectas.\n2. Levanta las puntas de los pies todo lo que puedas.\n3. Aguanta 1 s arriba y baja controlado.\n4. Repite sin mover los talones.\n\nOjo: Lo notarás en la espinilla, justo debajo de la rodilla. Para hacerlo más difícil, aleja los talones de la pared o pon una mochila sobre los pies."
+  },
+  {
+   "slug": "wall-sit",
+   "nombre": "Sentadilla isométrica en pared (wall sit)",
+   "grupo": "Tendones y tobillo",
+   "alias": [
+    "wall sit",
+    "wall sit isométrico",
+    "sentadilla isométrica",
+    "sentadilla en pared"
+   ],
+   "imagen": "wall-sit.png",
+   "trabaja": "cuádriceps y tendón rotuliano (sin moverte)",
+   "que_es": "Sentadilla aguantada con la espalda en la pared, sin moverte. Carga el tendón rotuliano de forma suave.",
+   "pasos": [
+    "Espalda pegada a la pared, pies a la anchura de la cadera y algo adelantados.",
+    "Baja hasta que las rodillas estén a 90° y encima de los tobillos.",
+    "Aguanta el tiempo indicado (45 s) respirando con normalidad.",
+    "Sube y descansa."
+   ],
+   "ojo": "Las rodillas no se van hacia dentro. Si te duele el tendón rotuliano, justo debajo de la rótula, sube un poco y acorta el tiempo.",
+   "en_casa": null,
+   "caption": "Sentadilla isométrica en pared (wall sit)\nTrabaja: cuádriceps y tendón rotuliano (sin moverte)\n\nSentadilla aguantada con la espalda en la pared, sin moverte. Carga el tendón rotuliano de forma suave.\n\nCómo se hace:\n1. Espalda pegada a la pared, pies a la anchura de la cadera y algo adelantados.\n2. Baja hasta que las rodillas estén a 90° y encima de los tobillos.\n3. Aguanta el tiempo indicado (45 s) respirando con normalidad.\n4. Sube y descansa.\n\nOjo: Las rodillas no se van hacia dentro. Si te duele el tendón rotuliano, justo debajo de la rótula, sube un poco y acorta el tiempo."
+  },
+  {
+   "slug": "tke-banda",
+   "nombre": "Extensión terminal de rodilla con banda (TKE)",
+   "grupo": "Tendones y tobillo",
+   "alias": [
+    "tke",
+    "tke con banda",
+    "terminal knee extension",
+    "extensión terminal de rodilla"
+   ],
+   "imagen": "tke-banda.png",
+   "trabaja": "vasto medial (cuádriceps interno) y estabilidad de rodilla",
+   "que_es": "Estirar la rodilla del todo contra una banda elástica. Fortalece la parte interna del cuádriceps, que estabiliza la rótula.",
+   "pasos": [
+    "Ata una banda a la altura de la rodilla a algo fijo, como la pata de una mesa o un poste.",
+    "Ponte de cara al anclaje con la banda por detrás de la rodilla: tirará de ella hacia delante.",
+    "Desde la rodilla un poco flexionada, estírala del todo apretando el muslo.",
+    "Aguanta 1 s y vuelve despacio."
+   ],
+   "ojo": "El talón no se levanta. Estira sin dar un golpe seco al bloquear la rodilla.",
+   "en_casa": null,
+   "caption": "Extensión terminal de rodilla con banda (TKE)\nTrabaja: vasto medial (cuádriceps interno) y estabilidad de rodilla\n\nEstirar la rodilla del todo contra una banda elástica. Fortalece la parte interna del cuádriceps, que estabiliza la rótula.\n\nCómo se hace:\n1. Ata una banda a la altura de la rodilla a algo fijo, como la pata de una mesa o un poste.\n2. Ponte de cara al anclaje con la banda por detrás de la rodilla: tirará de ella hacia delante.\n3. Desde la rodilla un poco flexionada, estírala del todo apretando el muslo.\n4. Aguanta 1 s y vuelve despacio.\n\nOjo: El talón no se levanta. Estira sin dar un golpe seco al bloquear la rodilla."
+  },
+  {
+   "slug": "propiocepcion",
+   "nombre": "Equilibrio a una pierna (propiocepción)",
+   "grupo": "Tendones y tobillo",
+   "alias": [
+    "propiocepción",
+    "propiocepcion",
+    "equilibrio",
+    "propiocepción con ojos cerrados",
+    "propiocepción dinámica"
+   ],
+   "imagen": "propiocepcion.png",
+   "trabaja": "tobillo y reflejos; el mejor seguro contra esguinces",
+   "que_es": "Mantener el equilibrio sobre un pie. Entrena los reflejos del tobillo: es el mejor seguro contra los esguinces.",
+   "pasos": [
+    "De pie sobre un pie, con la rodilla un poco flexionada, durante 30 s.",
+    "Cuando te resulte fácil, cierra los ojos.",
+    "Después, súbete a un cojín doblado o a una tabla de equilibrio.",
+    "El nivel más alto: que alguien te empuje suavemente por sorpresa."
+   ],
+   "ojo": "El objetivo es aguantar 30 s con los ojos cerrados sin mover el pie de apoyo. Mejor descalzo.",
+   "en_casa": "Un cojín doblado en lugar de la tabla.",
+   "caption": "Equilibrio a una pierna (propiocepción)\nTrabaja: tobillo y reflejos; el mejor seguro contra esguinces\n\nMantener el equilibrio sobre un pie. Entrena los reflejos del tobillo: es el mejor seguro contra los esguinces.\n\nCómo se hace:\n1. De pie sobre un pie, con la rodilla un poco flexionada, durante 30 s.\n2. Cuando te resulte fácil, cierra los ojos.\n3. Después, súbete a un cojín doblado o a una tabla de equilibrio.\n4. El nivel más alto: que alguien te empuje suavemente por sorpresa.\n\nOjo: El objetivo es aguantar 30 s con los ojos cerrados sin mover el pie de apoyo. Mejor descalzo.\nEn casa: Un cojín doblado en lugar de la tabla."
+  },
+  {
+   "slug": "movilidad-tobillo-pared",
+   "nombre": "Movilidad de tobillo contra la pared",
+   "grupo": "Movilidad",
+   "alias": [
+    "movilidad de tobillo",
+    "movilidad de tobillo contra la pared",
+    "movilidad de tobillo (pared)",
+    "knee to wall"
+   ],
+   "imagen": "movilidad-tobillo-pared.png",
+   "trabaja": "flexión del tobillo (que la rodilla pueda ir hacia delante)",
+   "que_es": "Llevar la rodilla hacia la pared sin levantar el talón. Mejora la flexión del tobillo, que protege el tobillo y la rodilla al caer.",
+   "pasos": [
+    "De pie frente a la pared, con la punta del pie de delante a unos 10 cm.",
+    "Lleva la rodilla a tocar la pared sin levantar el talón.",
+    "Si llegas, aleja el pie 1 cm y repite hasta encontrar tu límite.",
+    "Haz las repeticiones en ese límite. El objetivo es llegar a 10 cm o más."
+   ],
+   "ojo": "El talón no se levanta y la rodilla va hacia la punta del pie, no hacia dentro. Se hace antes de cada sesión.",
+   "en_casa": null,
+   "caption": "Movilidad de tobillo contra la pared\nTrabaja: flexión del tobillo (que la rodilla pueda ir hacia delante)\n\nLlevar la rodilla hacia la pared sin levantar el talón. Mejora la flexión del tobillo, que protege el tobillo y la rodilla al caer.\n\nCómo se hace:\n1. De pie frente a la pared, con la punta del pie de delante a unos 10 cm.\n2. Lleva la rodilla a tocar la pared sin levantar el talón.\n3. Si llegas, aleja el pie 1 cm y repite hasta encontrar tu límite.\n4. Haz las repeticiones en ese límite. El objetivo es llegar a 10 cm o más.\n\nOjo: El talón no se levanta y la rodilla va hacia la punta del pie, no hacia dentro. Se hace antes de cada sesión."
+  },
+  {
+   "slug": "worlds-greatest-stretch",
+   "nombre": "World's greatest stretch (estiramiento completo)",
+   "grupo": "Movilidad",
+   "alias": [
+    "world's greatest stretch",
+    "worlds greatest stretch",
+    "estiramiento completo"
+   ],
+   "imagen": "worlds-greatest-stretch.png",
+   "trabaja": "cadera, tobillo, isquios y parte alta de la espalda",
+   "que_es": "Un estiramiento en movimiento que abre la cadera, el tobillo, los isquios y la parte alta de la espalda en un solo gesto. Ideal para calentar.",
+   "pasos": [
+    "Da una zancada larga con la pierna derecha delante y apoya la mano izquierda en el suelo, por dentro del pie derecho.",
+    "Lleva el codo derecho hacia el empeine derecho, hasta donde llegues.",
+    "Gira el tronco y sube el brazo derecho hacia el techo, mirando la mano.",
+    "Si quieres, lleva la cadera atrás y estira la pierna de delante. Vuelve y cambia de lado."
+   ],
+   "ojo": "Movimientos lentos: coge aire al abrir y suéltalo al cerrar. La rodilla de atrás puede apoyarse en el suelo.",
+   "en_casa": null,
+   "caption": "World's greatest stretch (estiramiento completo)\nTrabaja: cadera, tobillo, isquios y parte alta de la espalda\n\nUn estiramiento en movimiento que abre la cadera, el tobillo, los isquios y la parte alta de la espalda en un solo gesto. Ideal para calentar.\n\nCómo se hace:\n1. Da una zancada larga con la pierna derecha delante y apoya la mano izquierda en el suelo, por dentro del pie derecho.\n2. Lleva el codo derecho hacia el empeine derecho, hasta donde llegues.\n3. Gira el tronco y sube el brazo derecho hacia el techo, mirando la mano.\n4. Si quieres, lleva la cadera atrás y estira la pierna de delante. Vuelve y cambia de lado.\n\nOjo: Movimientos lentos: coge aire al abrir y suéltalo al cerrar. La rodilla de atrás puede apoyarse en el suelo."
+  }
+ ]
+}

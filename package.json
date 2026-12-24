@@ -1,0 +1,16 @@
+{
+  "name": "coach-ia",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Entrenador IA: intervals.icu (+ Polar Verity Sense) → Claude → Telegram",
+  "scripts": {
+    "check": "node --env-file=.env check.mjs",
+    "plan": "node gen-plan.mjs",
+    "deploy": "node gen-plan.mjs && node deploy.mjs",
+    "logs": "npx wrangler@4 tail",
+    "dry": "node gen-plan.mjs && node --env-file=.env run-node.mjs --dry",
+    "webhook": "node gen-plan.mjs && node --env-file=.env webhook.mjs",
+    "test": "node gen-plan.mjs --ejemplo && node test/plan-test.mjs && node test/mock-test.mjs && node test/chat-test.mjs && node test/tramos-test.mjs"
+  }
+}
