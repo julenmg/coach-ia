@@ -2,12 +2,24 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { EJERCICIOS, PLAN_MD, SESIONES, SUSTITUCIONES } from "../src/plan-datos.js";
-import * as P from "../src/plan.js";
+import * as piernas from "../src/extras/piernas.js";
+import * as trail from "../src/deportes/trail.js";
+import * as estado from "../src/estado.js";
+import { suma } from "../src/fechas.js";
+import { KEY_CONFIG } from "../src/config.js";
+import { leeAjustes } from "../ajustes.mjs";
 import { albumes, runAviso } from "../src/avisos.js";
 import { runCoach } from "../src/coach.js";
-import { analizaDia } from "../src/tiempo.js";
+import { analizaDia } from "../src/extras/tiempo.js";
 import { atiende } from "../src/chat.js";
 
+// Las reglas, con los ajustes de ejemplo ya puestos
+const AJ = leeAjustes(true), con = (f) => (x) => f({ ...x, ajustes: AJ });
+const P = {
+  ...piernas, KEY_PLAN: estado.KEY_PLAN, suma, ESTADO_INICIAL: estado.estadoInicial(AJ),
+  decidir: con(piernas.decidir), decidirAviso: con(piernas.decidirAviso), decidirTrail: con(trail.decidirTrail),
+  textoAviso: (d, e, hoy, hrMax) => piernas.textoAviso(d, e, hoy, hrMax, AJ), lugarActual: (e, hoy) => estado.lugarActual(e, hoy, AJ),
+};
 // Con los ajustes de ejemplo: entreno lunes y jueves, partido el sábado, sesión A el martes; en "pueblo" hay monte
 const est = (x = {}) => ({ ...P.ESTADO_INICIAL, inicio: "2026-12-28", modo: "vacaciones", material: "gimnasio", lugar: "pueblo", ...x });
 const temporada = (x) => est({ modo: "temporada", ...x });
@@ -147,7 +159,7 @@ assert.equal(PLAN_MD, readFileSync(new URL("../plan/piernas-temporada.md", impor
 assert.deepEqual([1, 10, 11, 12, 21].map((n) => albumes(Array(n).fill("x")).map((g) => g.length).join("+")), ["1", "10", "6+5", "6+6", "7+7+7"]);
 
 // ── Avisos de la mañana, con red simulada ──
-const kv = new Map();
+const kv = new Map([[KEY_CONFIG, AJ]]), vacia = () => { kv.clear(); kv.set(KEY_CONFIG, AJ); };
 const store = { get: async () => null, add: async () => {}, getJson: async (k) => structuredClone(kv.get(k) ?? null), putJson: async (k, v) => void kv.set(k, structuredClone(v)) };
 const env = { INTERVALS_API_KEY: "k", INTERVALS_ATHLETE_ID: "i1", ANTHROPIC_API_KEY: "a", TELEGRAM_BOT_TOKEN: "t", TELEGRAM_CHAT_ID: "7", PUBLIC_URL: "https://w" };
 let tg = [], acts = [], well = [], claude = [], pedido = [], idsCaducados = false;
@@ -198,7 +210,7 @@ assert.equal(av(MA, [bb(LU, 70)]).decision.sesion, "A");
 assert.equal(av(DO, [bb(SA, 85)]).decision.sesion, "T");
 assert.equal(av(DO, [bb(SA, 50)]), null);
 for (const d of [LU, MI, JU, VI, SA]) assert.equal(av(d, [bb(P.suma(d, -1), 90)]), null, d);
-kv.clear(); kv.set(P.KEY_PLAN, temporada()); acts = [bb("2027-01-05", 70)]; well = bien(LU);
+vacia(); kv.set(P.KEY_PLAN, temporada()); acts = [bb("2027-01-05", 70)]; well = bien(LU);
 assert.deepEqual(await aviso(`${LU}T08:30:00Z`), { enviado: "parón" });
 assert.match(tg[0].text, /parón/);
 assert.equal(kv.get(P.KEY_PLAN).modo, "temporada");
@@ -213,7 +225,7 @@ const tool = (...l) => ({ stop_reason: "tool_use", content: l.map(([name, input]
 let uid = 1;
 const di = async (t, ...r) => { tg = []; pedido = []; claude = r; await atiende(env, store, { lee: async () => [], guarda: async () => {} }, { fecha: Date.now() / 1000, texto: t, imagenes: [] }); };
 const hoy = new Date(Date.now()).toLocaleDateString("sv", { timeZone: "Europe/Madrid" });
-kv.clear(); kv.set(P.KEY_PLAN, est()); acts = []; well = bien(hoy);
+vacia(); kv.set(P.KEY_PLAN, est()); acts = []; well = bien(hoy);
 await di("¿qué hago hoy?", tool(["recomendar_entreno", {}]), text("Toca A"));
 assert.deepEqual(tg.map((x) => x.m), ["sendMessage", "sendMessage", "sendMediaGroup", "sendMediaGroup"]);
 assert.equal(tg[0].text, "Toca A"); assert.match(tg[1].text, /^Sesión A/);

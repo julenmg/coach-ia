@@ -1,16 +1,11 @@
-// Junta el plan y los ajustes en src/plan-datos.js, para que el Worker los lleve dentro.
-// Usa privado/ajustes.json y privado/piernas-temporada.md si existen; si no, los de ejemplo.
-//   node gen-plan.mjs --ejemplo   → siempre los de ejemplo (lo usan las pruebas)
-// "npm run deploy" y "npm test" lo ejecutan solos. Si un ejercicio del plan no tiene imagen, falla.
+// Junta el plan de piernas (plan/) en src/plan-datos.js, para que el Worker lo lleve dentro. No lleva nada personal.
+// Lo ejecutan solos "wrangler deploy" (ver [build] en wrangler.toml) y "npm test". Si un ejercicio no tiene imagen, falla.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
-import { buscaSlugs } from "./src/ejercicios.js";
-import { leeAjustes, privado } from "./ajustes.mjs";
+import { buscaSlugs } from "./src/extras/ejercicios.js";
 
 const P = new URL("./plan/", import.meta.url);
 const lee = (f) => readFileSync(new URL(f, P), "utf8");
-const ejemplo = process.argv.includes("--ejemplo");
-const AJUSTES = leeAjustes(ejemplo);
-const temporada = (!ejemplo && privado("piernas-temporada.md")) || lee("piernas-temporada.md"), original = lee("piernas-irrompibles.md");
+const temporada = lee("piernas-temporada.md"), original = lee("piernas-irrompibles.md");
 const json = JSON.parse(lee("ejercicios/ejercicios.json"));
 const EJERCICIOS = json.ejercicios.map(({ slug, nombre, grupo, alias, caption }) => ({ slug, nombre, grupo, alias, caption }));
 const fallos = [];
@@ -62,8 +57,8 @@ for (const f of entre(original, "## 7.", "\n## ").split("\n#### ").slice(1)) {
 }
 if (fallos.length) { console.error("❌ Plan de piernas:\n- " + fallos.join("\n- ")); process.exit(1); }
 
-const out = { AJUSTES: { ...AJUSTES, vars: undefined }, PLAN_MD: temporada, VERSION_FOTOS: json.version, EJERCICIOS, SESIONES, SUSTITUCIONES, FICHAS };
+const out = { PLAN_MD: temporada, VERSION_FOTOS: json.version, EJERCICIOS, SESIONES, SUSTITUCIONES, FICHAS };
 writeFileSync(new URL("./src/plan-datos.js", import.meta.url),
-  "// Generado por gen-plan.mjs a partir de plan/ y privado/. No lo edites a mano ni lo subas a git.\n" +
+  "// Generado por gen-plan.mjs a partir de plan/. No lo edites a mano ni lo subas a git.\n" +
   Object.entries(out).map(([k, v]) => `export const ${k} = ${JSON.stringify(v, null, 1)};\n`).join(""));
-console.log(`Ajustes ${ejemplo || !privado("ajustes.json") ? "de ejemplo" : "de privado/"}. Plan de piernas: ${EJERCICIOS.length} ejercicios con imagen, ${Object.keys(FICHAS).length} fichas.`);
+console.log(`Plan de piernas: ${EJERCICIOS.length} ejercicios con imagen, ${Object.keys(FICHAS).length} fichas.`);

@@ -1,7 +1,11 @@
 // Prueba sin red: simula intervals.icu, Polar, Claude y Telegram.
 //   node test/mock-test.mjs
 import assert from "node:assert/strict";
-import { runCoach, MARKER, _internals as I } from "../src/coach.js";
+import { runCoach as corre, MARKER, _internals as I } from "../src/coach.js";
+import { leeAjustes } from "../ajustes.mjs";
+
+const ajustes = { ...leeAjustes(true), vars: {} }; // los de ejemplo, con todos los módulos
+const runCoach = (env, opts) => corre(env, { ajustes, ...opts });
 
 const now = Date.now();
 const H = 3600e3;
@@ -118,10 +122,10 @@ assert.ok(Math.abs(w200.start - swimStart) < 2000, "start_date_local + TZ → UT
 const wp = I.polarWindow(polarList[0]);
 assert.ok(Math.abs(wp.start - (swimStart + 20e3)) < 2000, "Polar start + offset → UTC correcto");
 assert.ok(I.overlapRatio(w200, wp) > 0.9);
-const cfg = { polarOnlyName: "Baloncesto" };
+const cfg = { polarOnlyName: "Baloncesto", modulos: { baloncesto: true } };
 assert.equal(I.polarSessionName(cfg, { sport: "OTHER", detailed_sport_info: "OTHER_INDOOR" }), "Baloncesto");
 assert.equal(I.polarSessionName(cfg, { sport: "OTHER", detailed_sport_info: "BASKETBALL" }), "Baloncesto");
-assert.equal(I.polarSessionName(cfg, { sport: "RUNNING" }), "Verity Sense · running");
+assert.equal(I.polarSessionName(cfg, { sport: "RUNNING" }), "Sensor de pulso · running");
 assert.ok(I.isPolarSwim(polarList[0]) && !I.isPolarSwim(polarList[1]));
 
 const ids = (r) => r.procesadas.map((p) => p.id).sort();
@@ -140,7 +144,7 @@ assert.deepEqual(ids(dry), ["i100", "i200", "polar:pBASKET"], "el baloncesto se 
 assert.deepEqual(dry.esperando.map((p) => p.id), ["i300"]);
 assert.equal(dry.subidas_polar.length, 0, "aún no toca subir nada a intervals.icu");
 const datos = (id) => dry.procesadas.find((p) => p.id === id).datos;
-assert.match(datos("i200").frecuencia_cardiaca.fuente, /Verity/);
+assert.match(datos("i200").frecuencia_cardiaca.fuente, /sensor de pulso/i);
 assert.ok(datos("i200").frecuencia_cardiaca.fc_media >= 130, "usa FC del Polar, no la de muñeca");
 assert.equal(datos("i200").splits_natacion.cada_metros, 100);
 assert.equal(datos("i200").splits_natacion.splits.length, 14); // 1475 m registrados → 14 splits completos de 100 m

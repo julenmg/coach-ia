@@ -32,7 +32,7 @@ async function intervals() {
   if (!r.ok) return no(`intervals.icu responde ${r.status}`, "Revisa la clave y que el ID empiece por i");
   const acts = r.body || [];
   const orden = [...acts].sort((a, b) => String(b.start_date_local).localeCompare(String(a.start_date_local)));
-  if (!orden.length) return no("intervals.icu: la clave funciona, pero no hay actividades en 30 días", "Settings → Connections: conecta tu reloj (Suunto, Garmin, Coros…) con la descarga de actividades marcada");
+  if (!orden.length) return no("intervals.icu: la clave funciona, pero no hay actividades en 30 días", "Settings → Connections: conecta tu reloj (Garmin, Suunto, COROS, Huawei…) con la descarga de actividades marcada");
   ok(`intervals.icu: ${orden.length} actividades en 30 días. Última: ${orden[0].name} (${String(orden[0].start_date_local).slice(0, 10)}), id ${orden[0].id}`);
 }
 
@@ -73,7 +73,7 @@ async function claude() {
 
 async function polar() {
   const token = get("POLAR_ACCESS_TOKEN");
-  if (!token) return nota("Polar: sin configurar. Solo hace falta si grabas con un sensor de Polar sin reloj", "node polar-setup.mjs CLIENT_ID CLIENT_SECRET");
+  if (!token) return nota("Sensor Polar sin reloj: sin configurar. Los demás relojes y sensores llegan por intervals.icu", "Si lo usas: node polar-setup.mjs CLIENT_ID CLIENT_SECRET");
   const r = await call("https://www.polaraccesslink.com/v3/exercises", { headers: { Authorization: `Bearer ${token}`, Accept: "application/json" } });
   if (!r.ok) return no(`Polar responde ${r.status}`, "Repite polar-setup.mjs; si es un 403, acepta los consentimientos en account.polar.com");
   const ex = (Array.isArray(r.body) ? r.body : []).sort((a, b) => String(b.start_time).localeCompare(String(a.start_time)));
@@ -89,8 +89,8 @@ await polar();
 const { vars } = leeAjustes();
 privado("ajustes.json") ? ok("privado/ajustes.json") : no("Falta privado/ajustes.json", "Copia ajustes.example.json y cámbialo por lo tuyo");
 privado("perfil.md")?.trim() ? ok("privado/perfil.md") : no("Falta privado/perfil.md", "Copia perfil.example.md y cuéntale quién eres, qué haces y qué buscas");
-vars.PUBLIC_URL ? ok(`PUBLIC_URL: ${vars.PUBLIC_URL}`) : nota("Sin PUBLIC_URL no se envían las fotos de los ejercicios", "Tras el primer despliegue, pon la dirección del Worker en \"vars\" de privado/ajustes.json y repite npm run deploy");
-get("RUN_KEY") ? ok("RUN_KEY puesta") : no("Falta RUN_KEY", "Invéntate una contraseña larga de letras y números");
+vars.PUBLIC_URL ? ok(`PUBLIC_URL: ${vars.PUBLIC_URL}`) : nota("Sin PUBLIC_URL no se envían las fotos de los ejercicios", "Tras el primer despliegue, pon la dirección del Worker en \"vars\" de privado/ajustes.json y ejecuta npm run ajustes -- --reemplazar");
+get("RUN_KEY") || get("SETUP_KEY") ? ok("RUN_KEY o SETUP_KEY puesta") : no("Falta RUN_KEY o SETUP_KEY", "Invéntate una contraseña larga de letras y números");
 
 console.log(faltan ? `\nFaltan ${faltan}. Arregla lo marcado con ❌ y repite.` : "\nTodo listo. Siguiente paso:  npm run deploy");
 process.exitCode = faltan ? 1 : 0;

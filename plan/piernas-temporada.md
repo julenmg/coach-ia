@@ -26,7 +26,7 @@ Es la adaptación del plan de 12 semanas «Piernas Irrompibles» a una temporada
 
 **Por qué el martes:** es el día siguiente al primer entreno. Deja dos días hasta el siguiente y cuatro hasta el partido, así que las agujetas, que aparecen a las 24–48 h, se han pasado para el sábado.
 
-Esta semana es un ejemplo. Los días de verdad se ponen en `privado/ajustes.json`; si cambias la tabla, copia antes este archivo a `privado/`.
+Esta semana es un ejemplo. Los días de verdad están en los ajustes del atleta (baloncesto_semana y dia_sesion_a) y mandan sobre esta tabla.
 
 ## 3. Bloques de 12 semanas
 

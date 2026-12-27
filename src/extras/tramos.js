@@ -1,7 +1,40 @@
 // tramos.js — Comparar el mismo tramo entre rutas usando el GPS de intervals.icu.
 // Arriba, geometría pura (sin red). Abajo, lo que lee intervals.icu y guarda en KV.
-import { icuGet, isoDate } from "./coach.js";
+import { isoDate } from "../fechas.js";
+import { icuGet } from "../servicios.js";
 import { normaliza } from "./ejercicios.js";
+
+export const modulo = {
+  id: "tramos", tipo: "extra", nombre: "Tramos", activo: true, que: "compara la misma subida o el mismo trozo de ruta entre días, con el GPS",
+  chat: () => [
+    `- TRAMOS: si pregunta cuánto ha tardado en un trozo concreto de una ruta (una subida, un cortafuegos) o quiere compararlo entre días, usa comparar_tramo: mide con el GPS. Si ese tramo no está en tramos_guardados, defínelo antes con guardar_tramo: saca el inicio y el fin de sus capturas o de lo que diga, y busca el id de la actividad por fecha, distancia y duración. Mejor el tiempo transcurrido que el km, que varía entre aplicaciones. Si no sabes el inicio, el fin o la actividad, pregúntaselo. Ponle un nombre corto y dile cuál es.`,
+    `- Al comparar un tramo, da la fecha y el tiempo de cada pasada, di cuál es la mejor y qué dicen la FC y la velocidad de subida. Si salen menos pasadas de las que pide, di cuántas actividades se han mirado, y si quedan por mirar, ofrécele seguir. Todas son el mismo tramo: unos metros más o menos de distancia son ruido del GPS, no lo comentes.`,
+  ],
+  herramientas: () => [
+    {
+      name: "guardar_tramo",
+      description: "Define un tramo (una subida, un cortafuegos) a partir de una actividad con GPS, para poder compararlo entre rutas. Devuelve sus datos en esa actividad: comprueba que cuadran con lo que ha dicho o con sus capturas.",
+      input_schema: { type: "object", properties: {
+        nombre: { type: "string", description: "Corto y reconocible, p. ej. «Subida al cortafuegos»" },
+        actividad_id: { type: "string", description: "El id de la sesión, p. ej. i12345" },
+        inicio: { type: "string", description: "Tiempo transcurrido (40:43 o 1:03:23) o kilómetro (5.42)" },
+        fin: { type: "string", description: "Igual que inicio" },
+        reemplazar: { type: "boolean", description: "true solo si quiere cambiar un tramo que ya existe" },
+      }, required: ["nombre", "actividad_id", "inicio", "fin"] },
+    },
+    {
+      name: "comparar_tramo",
+      description: "Busca con el GPS las últimas veces que ha hecho un tramo guardado, de la más reciente hacia atrás, y da el tiempo, la velocidad de subida, el ritmo y la FC de cada una.",
+      input_schema: { type: "object", properties: {
+        nombre: { type: "string" },
+        cuantas: { type: "integer", description: "Cuántas pasadas. Si no lo dice, 3" },
+        desde: { type: "string", description: "AAAA-MM-DD. Solo si pide un periodo" },
+      }, required: ["nombre"] },
+    },
+    { name: "listar_tramos", description: "Tramos guardados, con su distancia y su desnivel.", input_schema: { type: "object", properties: {} } },
+    { name: "borrar_tramo", description: "Borra un tramo guardado.", input_schema: { type: "object", properties: { nombre: { type: "string" } }, required: ["nombre"] } },
+  ],
+};
 
 const CERCA = 30;        // m: así de cerca hay que pasar del inicio y del fin
 const HUELLA = 40;       // m: separación máxima respecto al recorrido de referencia

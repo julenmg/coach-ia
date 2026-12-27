@@ -1,17 +1,10 @@
-// Despliega el Worker: "npm run deploy".
-//   1. Sube el código, las variables de wrangler.toml, las de privado/ajustes.json y las claves de .env.
-//   2. Sube privado/perfil.md como secreto ATHLETE_PROFILE.
+// "npm run deploy": despliega el Worker. Desde el ordenador sube también las claves de .env. En Cloudflare (Workers
+// Builds o el botón «Deploy to Cloudflare») no hay .env: las claves ya están en el panel y no se tocan.
+// Lo personal no va aquí: está en el KV. Se cambia con el bot o, desde el ordenador, con "npm run ajustes".
 import { spawnSync } from "node:child_process";
-import { leeAjustes, privado } from "./ajustes.mjs";
+import { existsSync } from "node:fs";
 
-const wrangler = (args, input) => {
-  const r = spawnSync("npx", ["wrangler@4", ...args], { input, stdio: [input == null ? "inherit" : "pipe", "inherit", "inherit"], shell: process.platform === "win32" });
-  if (r.status !== 0) process.exit(r.status || 1);
-};
-const perfil = privado("perfil.md")?.trim();
-if (Buffer.byteLength(perfil || "") > 5000) { console.error("❌ privado/perfil.md pasa de 5 KB, el máximo de Cloudflare: acórtalo"); process.exit(1); }
-
-const vars = Object.entries(leeAjustes().vars).flatMap(([k, v]) => ["--var", `${k}:${v}`]);
-wrangler(["deploy", "--secrets-file", ".env", ...vars]);
-if (perfil) wrangler(["secret", "put", "ATHLETE_PROFILE"], perfil);
-else console.log("⚠️  Sin privado/perfil.md: el entrenador no sabrá nada de ti. Copia perfil.example.md y complétalo.");
+const claves = existsSync(".env") ? ["--secrets-file", ".env"] : [];
+if (!claves.length && !process.env.CI) console.log("Sin .env: subo solo el código. Las claves se ponen en el panel de Cloudflare.");
+const r = spawnSync("npx", ["wrangler@4", "deploy", ...claves], { stdio: "inherit", shell: process.platform === "win32" });
+process.exit(r.status ?? 1);

@@ -3,13 +3,14 @@
 //   node --env-file=.env run-node.mjs --dry --id=i123  → prueba con una actividad concreta
 //   node --env-file=.env run-node.mjs                  → ejecución real
 import { runCoach } from "./src/coach.js";
-import { leeAjustes, privado } from "./ajustes.mjs";
+import { leeAjustes } from "./ajustes.mjs";
 
 const args = process.argv.slice(2);
 const idArg = args.find((a) => a.startsWith("--id="));
 
 try {
-  const result = await runCoach({ ATHLETE_PROFILE: privado("perfil.md") || "", ...leeAjustes().vars, ...process.env }, {
+  const result = await runCoach(process.env, {
+    ajustes: leeAjustes(),
     dryRun: args.includes("--dry"),
     forceId: idArg ? idArg.slice(5) : undefined,
   });

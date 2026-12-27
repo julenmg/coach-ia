@@ -7,20 +7,27 @@ Habla en español con la persona que lo instala, salvo que te escriba en otro id
 Un Cloudflare Worker (plan gratuito, cron cada 10 minutos) que, después de cada sesión de entrenamiento, pide un análisis a la API de Claude y lo envía por Telegram. El mismo bot contesta preguntas, lee fotos y compara tramos por GPS.
 
 - **Sesiones con reloj:** llegan a través de intervals.icu.
-- **Polar Verity Sense (opcional):** para deportes sin reloj y para el pulso en natación. Sin `POLAR_ACCESS_TOKEN`, el entrenador funciona solo con intervals.icu.
+- **Relojes y sensores de cualquier marca:** llegan por intervals.icu, también las bandas y brazaletes emparejados con el reloj. No des por hecha ninguna marca en los textos.
+- **Sensor Polar sin reloj (opcional):** la única conexión propia (`src/polar.js`), para deportes sin reloj y para el pulso en natación. Sin permiso de Polar, el entrenador funciona solo con intervals.icu.
 
-El `README.md` tiene la guía completa. El código está en `src/` y las pruebas sin red en `test/`.
+El `README.md` tiene la guía completa y `INSTALAR.md`, la instalación desde el navegador (`src/setup.js`: `/setup`, `/polar/login` y `/start <SETUP_KEY>`). El orden de abajo es para montarlo desde el ordenador. El código está en `src/` y las pruebas sin red en `test/`.
+
+**Lo que cambia de una persona a otra es configuración, no código.** Vive en el KV de cada Worker (clave `config`) y se cambia con el bot: `/perfil`, `/modulos` o hablando. Los deportes son módulos en `src/deportes/` y lo demás en `src/extras/`; la lista está en `src/modulos.js`. Nada de `src/`, `wrangler.toml` ni `plan/` puede llevar datos de alguien. En `wrangler.toml` no hay `[vars]` ni `id` del KV, y tiene que seguir así.
+
+Si existe `COLABORAR.md`, léelo y cumple sus reglas.
 
 ## Lo personal va en `privado/`
 
 `privado/` está en `.gitignore`. Nada de lo que hay dentro puede acabar en un archivo del repo, en un commit ni en un ejemplo.
 
-- `privado/perfil.md`: quién es, semana tipo, objetivos y lesiones. Se sube como secreto `ATHLETE_PROFILE`.
-- `privado/ajustes.json`: nombre, lugares, baloncesto, plan y variables (`vars` sustituye a las de `wrangler.toml`).
-- `privado/piernas-temporada.md` (opcional): sustituye a `plan/piernas-temporada.md`.
+- `privado/perfil.md`: quién es, semana tipo, objetivos y lesiones. `npm run ajustes` lo guarda en el KV.
+- `privado/ajustes.json`: nombre, módulos, lugares, baloncesto, plan y variables (`vars`, lista cerrada en `src/config.js`). También van al KV con `npm run ajustes`.
+- `privado/piernas-temporada.md` (opcional): sustituye al texto de `plan/piernas-temporada.md` que lee Claude. Los ejercicios salen siempre de `plan/`.
 - `privado/ESTADO.md` (opcional): notas del montaje. **Si existe, léelo al empezar** y mantenlo al día.
 
-`src/plan-datos.js` lo genera `gen-plan.mjs` con esos datos: tampoco va a git.
+El KV manda: si el Worker ya tiene ajustes, estos archivos pueden estar desfasados. `npm run ajustes -- --reemplazar` pisa lo cambiado con el bot, así que pregunta antes.
+
+`src/plan-datos.js` lo genera `gen-plan.mjs` a partir de `plan/`, también dentro de `wrangler deploy`: no va a git.
 
 ## Objetivo
 
@@ -41,10 +48,10 @@ Necesita Node.js 22.19 o más, porque Wrangler ya no funciona con la 20.
    - En Settings → Developer Settings, crea la API key. El ID del atleta (`i12345`) está en la URL del perfil.
 4. **Telegram:** crea el bot con @BotFather y guarda el token. Pídele que escriba «hola» al bot desde su móvil, y `npm run check` dirá qué número va en `TELEGRAM_CHAT_ID`.
 5. **API de Claude:** crea la clave en https://platform.claude.com y propón un límite de gasto mensual. Va aparte de la suscripción.
-6. **RUN_KEY:** genera una al azar, por ejemplo con `node -e "console.log(crypto.randomUUID().replaceAll('-', ''))"`.
-7. **Perfil y ajustes:** pregunta nombre, edad, semana tipo, FC máxima, próximas carreras con fecha, lesiones, si juega a baloncesto y qué días, dónde entrena y si quiere el plan de piernas. Con eso, completa `privado/perfil.md` y `privado/ajustes.json` (los campos están en el README). Si no quiere el plan, `plan.propuesta_diaria` va en `false`.
+6. **SETUP_KEY y RUN_KEY:** genera cada una al azar, por ejemplo con `node -e "console.log(crypto.randomUUID().replaceAll('-', ''))"`.
+7. **Perfil y ajustes:** pregunta nombre, edad, semana tipo, FC máxima, próximas carreras con fecha, lesiones, si juega a baloncesto y qué días, dónde entrena y qué módulos quiere (están en el README). Con eso, completa `privado/perfil.md` y `privado/ajustes.json` (los campos están en el README). Si no quiere el plan de piernas, `modulos.piernas` va en `false`.
 8. **Desplegar:** con `npm test` y `npm run check` en verde, ejecuta `npx wrangler@4 login` (acepta en el navegador) y `npm run deploy`. Si Wrangler pregunta por el KV `COACH_KV`, elige crear uno nuevo. Si la cuenta es nueva, Cloudflare pide elegir un subdominio `workers.dev`.
-9. **PUBLIC_URL:** pon la dirección del Worker en `vars` de `privado/ajustes.json` y repite `npm run deploy`. Sin ella no llegan las fotos de los ejercicios.
+9. **Ajustes:** pon la dirección del Worker en `PUBLIC_URL`, dentro de `vars` de `privado/ajustes.json`, y ejecuta `npm run ajustes`. Sin `PUBLIC_URL` no llegan las fotos de los ejercicios.
 10. **Probar:** `curl "https://<dirección del worker>/run?key=<RUN_KEY>&dry=1"`, y otra vez añadiendo `&id=<id>` con una actividad reciente. Enséñale el mensaje que se generaría. **Sin `dry=1` se envía de verdad.** Con `npm run logs` ves cada pasada en directo.
 11. **Chat:** `npm run webhook -- https://<dirección del worker>`. Sin dirección, muestra el estado. Hay que repetirlo si cambia `RUN_KEY`. Con el webhook activo, `npm run check` ya no puede averiguar `TELEGRAM_CHAT_ID`.
 
@@ -61,14 +68,14 @@ Puede estar manejándote desde el móvil con Remote Control. Los pasos que abren
 
 ## Claves
 
-- Van solo en `.env`. No las muestres en tus respuestas, no las copies a otros archivos y no las subas a git.
+- Van solo en `.env` o en los secretos del Worker, en el panel de Cloudflare. No las muestres en tus respuestas, no las copies a otros archivos y no las subas a git.
 - Para comprobarlas, usa `npm run check`, no `cat .env`.
 - La dirección de descarga de archivos de Telegram lleva el token del bot: ni se registra ni se manda a ningún sitio.
 - Si prefiere pegarlas a mano en `.env`, di dónde va cada una y espera.
 
 ## Si cambias el código
 
-- Ejecuta `npm test` antes de volver a desplegar. Usa siempre los ajustes de ejemplo, no los de `privado/`. Simula intervals.icu, Polar, Claude y Telegram.
+- Ejecuta `npm test` antes de volver a desplegar. Usa siempre los ajustes de ejemplo, no los de `privado/`. Simula intervals.icu, Polar, Claude y Telegram. `test/modulos-test.mjs` prueba todas las combinaciones de módulos encendidos y apagados. `test/regresion-test.mjs` fija lo que el entrenador ya hacía, entrando por el cron, `/run` y Telegram: si falla, algo se ha roto. `test/setup-test.mjs` instala un Worker desde cero y comprueba que ninguna página ni registro enseña una clave. `test/referencia.json` solo se regraba (`--graba`) cuando el cambio en las propuestas es a propósito.
 - Pide permiso antes de `npm run deploy`.
 - Límites del plan gratuito de Cloudflare: 10 ms de CPU por ejecución y 50 peticiones. Lo pesado va en la cola (`src/buzon.js`, un Durable Object), que tiene más margen.
 - Al subir cambios, comprueba con `git status` que no aparece nada de `privado/`, `.env` ni `src/plan-datos.js`.

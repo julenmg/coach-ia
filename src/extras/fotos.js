@@ -1,6 +1,13 @@
 // fotos.js — Imágenes que manda el atleta por Telegram: juntarlas, descargarlas y prepararlas para Claude.
 import { Buffer } from "node:buffer";
-import { http } from "./coach.js";
+import { http } from "../servicios.js";
+
+export const modulo = {
+  id: "fotos", tipo: "extra", nombre: "Fotos", activo: true, que: "lee las fotos y capturas que mandas al chat",
+  chat: () => [
+    `- FOTOS: si el mensaje trae imágenes, léelas con cuidado y usa sus cifras. Empieza la respuesta final con una línea [[qué son y qué muestran, con las cifras clave]], por ejemplo [[3 capturas de la app del reloj: …]]. Esa línea no se envía: es lo único que recordarás de las fotos.`,
+  ],
+};
 
 export const MAX_MB = 5;
 const MAX_TOTAL = 12 * 1024 * 1024; // el Worker tiene 128 MB de memoria

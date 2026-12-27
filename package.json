@@ -1,16 +1,37 @@
 {
   "name": "coach-ia",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
   "type": "module",
-  "description": "Entrenador IA: intervals.icu (+ Polar Verity Sense) → Claude → Telegram",
+  "description": "Entrenador IA: intervals.icu (+ sensor Polar) → Claude → Telegram",
   "scripts": {
+    "prepare": "node -e \"if(require('fs').existsSync('.githooks'))require('child_process').spawnSync('git',['config','core.hooksPath','.githooks'])\"",
     "check": "node --env-file=.env check.mjs",
     "plan": "node gen-plan.mjs",
-    "deploy": "node gen-plan.mjs && node deploy.mjs",
+    "deploy": "node deploy.mjs",
+    "ajustes": "node subir-ajustes.mjs",
     "logs": "npx wrangler@4 tail",
     "dry": "node gen-plan.mjs && node --env-file=.env run-node.mjs --dry",
     "webhook": "node gen-plan.mjs && node --env-file=.env webhook.mjs",
-    "test": "node gen-plan.mjs --ejemplo && node test/plan-test.mjs && node test/mock-test.mjs && node test/chat-test.mjs && node test/tramos-test.mjs"
+    "test": "node gen-plan.mjs && node test/plan-test.mjs && node test/mock-test.mjs && node test/chat-test.mjs && node test/tramos-test.mjs && node test/modulos-test.mjs && node test/regresion-test.mjs && node test/setup-test.mjs"
+  },
+  "cloudflare": {
+    "bindings": {
+      "INTERVALS_API_KEY": {
+        "description": "En [intervals.icu](https://intervals.icu/settings): Settings → Developer Settings → API key."
+      },
+      "INTERVALS_ATHLETE_ID": {
+        "description": "Tu Athlete ID de intervals.icu. Está junto a la API key y empieza por `i`."
+      },
+      "TELEGRAM_BOT_TOKEN": {
+        "description": "Habla con [@BotFather](https://t.me/BotFather), escribe `/newbot` y copia el token."
+      },
+      "ANTHROPIC_API_KEY": {
+        "description": "Créala en [Claude Console](https://platform.claude.com), con saldo y un límite de gasto mensual."
+      },
+      "SETUP_KEY": {
+        "description": "Invéntate una contraseña de al menos 12 letras y números, sin espacios. La usarás para abrir `/setup` y vincular el bot."
+      }
+    }
   }
 }

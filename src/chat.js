@@ -1,16 +1,20 @@
 // chat.js — Conversación con el entrenador por Telegram.
 // Telegram llama a POST /telegram del Worker con cada mensaje (se activa con "npm run webhook"), el Worker lo deja en
 // la cola (buzon.js) y la cola llama a atiende().
-import {
-  loadConfig, icuGet, getWellness, callClaude, sendTelegram, http, isoDate, historyRow, calendario, fechaLarga,
-  ACTIVITY_FIELDS, MARKER, KEY_NOTES, KEY_ANALYSES,
-} from "./coach.js";
-import { AJUSTES, PLAN_MD, FICHAS } from "./plan-datos.js";
-import { KEY_AVISO, KEY_PLAN, aplicar, buscaEjercicio, contextoPlan, decidir, decidirTrail, ejercicio, esBaloncesto, lugarActual, montarSesion, suma, textoSesion, textoTrail } from "./plan.js";
-import { ahoraLocal, enviarFotos, leePlan } from "./avisos.js";
-import { LUGARES, prevision } from "./tiempo.js";
-import { ErrorDeFoto, MAX_MB, descargaImagenes } from "./fotos.js";
-import { borrarTramo, compararTramo, guardarTramo, listarTramos, presupuesto } from "./tramos.js";
+import { ACTIVITY_FIELDS, KEY_ANALYSES, KEY_NOTES, MARKER, historyRow, textoPlan } from "./coach.js";
+import { KEY_CONFIG, cambia, cambiaModulo, conAjustes, entorno, faltan, guardaConfig, herramientaAjustes, leeModulos, resumenAjustes, textoModulos, textoPerfil } from "./config.js";
+import { enviarFotos } from "./avisos.js";
+import { esBaloncesto, proximos7Dias } from "./deportes/baloncesto.js";
+import { decidirTrail, textoTrail } from "./deportes/trail.js";
+import { KEY_PLAN, leePlan, lugarActual } from "./estado.js";
+import { ErrorDeFoto, MAX_MB, descargaImagenes } from "./extras/fotos.js";
+import { KEY_AVISO, aplicar, buscaEjercicio, contextoPlan, decidir, ejercicio, montarSesion, textoSesion } from "./extras/piernas.js";
+import { prevision } from "./extras/tiempo.js";
+import { borrarTramo, compararTramo, guardarTramo, listarTramos, presupuesto } from "./extras/tramos.js";
+import { ahoraLocal, calendario, fechaLarga, isoDate, suma } from "./fechas.js";
+import { herramientasModulos, reglasChat } from "./modulos.js";
+import { FICHAS } from "./plan-datos.js";
+import { callClaude, getWellness, http, icuGet, sendTelegram } from "./servicios.js";
 
 const KEY_CHAT = "chat:estado";
 const DAY = 86400;
@@ -18,12 +22,8 @@ const MAX_HISTORY = 20; // mensajes (10 preguntas con su respuesta)
 const MAX_NOTES = 30;
 const MAX_FOTOS = 10; // las que caben en un álbum de Telegram
 
-// Lo que depende de los ajustes de cada persona
-const DIA = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
-const SEMANA_TXT = [1, 2, 3, 4, 5, 6, 0].filter((d) => AJUSTES.semana[d]).map((d) => `${DIA[d]}: ${AJUSTES.semana[d]}`).join(", ") || "sin baloncesto fijo";
-const MONTES = Object.values(LUGARES).filter((l) => l.monte).map((l) => `${l.nombre} (${l.monte})`).join(", ");
-
-export const CHAT_PROMPT = `Eres el entrenador personal de un deportista amateur multideporte y hablas con el atleta por Telegram. Más abajo tienes en JSON su perfil, sus sesiones, su bienestar, tus últimos análisis y las notas que te ha pedido recordar.
+/** Instrucciones del chat, con las reglas de los módulos encendidos. */
+export const promptChat = (c) => [`Eres el entrenador personal de un deportista amateur multideporte y hablas con el atleta por Telegram. Más abajo tienes en JSON su perfil, sus sesiones, su bienestar, tus últimos análisis y las notas que te ha pedido recordar.
 
 Responde en español, directo y cercano, a lo que pregunta. Empieza por la respuesta. Normalmente bastan 60-150 palabras. Texto plano: sin markdown ni tablas.
 
@@ -34,21 +34,13 @@ Reglas:
 - Si propone un plan, valóralo con su carga, su bienestar y sus objetivos, y ajústalo con cifras concretas. Puedes rectificar tu análisis anterior si lo que cuenta lo cambia.
 - No hagas diagnósticos médicos. Ante dolor fuerte, dolor en el pecho, mareos o molestias que persisten, recomienda parar y consultar a un profesional.
 - Usa guardar_nota cuando te pida recordar algo o cuente algo que afecte a los próximos entrenos (una molestia, un viaje, un cambio de planes u objetivo). Escribe fechas concretas, no «mañana». Usa borrar_nota cuando una nota deje de valer. Di en tu respuesta qué has apuntado o borrado, y no digas que lo has hecho sin usar la herramienta.
-- Los datos de abajo solo cubren las dos últimas semanas. Si pregunta por algo anterior, por su evolución o por comparaciones, usa resumen_mensual o buscar_sesiones antes de contestar. Compara sesiones parecidas y avisa si son pocas. El ritmo se calcula con el tiempo en movimiento, que puede incluir descansos en la piscina.
-- PLAN DE PIERNAS: está más abajo. Tenlo en cuenta en todo lo que digas. plan_piernas dice en qué semana, bloque y modo está, sus cargas y el dolor que ha contado.
-- Si pregunta qué hacer hoy o mañana, pide una sesión de piernas, fuerza o trail, propone una o pregunta por el tiempo para salir, usa recomendar_entreno y respeta lo que devuelva: las reglas ya están aplicadas y sus límites no se negocian. En "se_enviara" pone qué manda el bot después de tu mensaje (los ejercicios con fotos, o los detalles del trail): tú explica en 2-4 frases por qué toca, sin repetirlo, y menciona la alternativa si la hay. Si es "nada", explica por qué y propón otra cosa.
-${MONTES ? `- Tiene monte cerca en ${MONTES}: estando allí, con buen tiempo y piernas frescas, el trail es la primera opción. ` : "- "}Trail largo y sesión A o B el mismo día, no. No inventes senderos, desniveles ni previsión.
-- Si pregunta cómo se hace un ejercicio, usa ver_ejercicio. La foto con la explicación se manda sola: añade solo lo que aporte algo más. Si la ficha y una nota de Revisión se contradicen, vale la Revisión.
-- Actualiza el plan con las herramientas en cuanto cuente algo: vacaciones, material («hoy no tengo pesas» es casa o nada; pregunta si no está claro), sesiones hechas, pesos y repeticiones, dolor o cambios de baloncesto. Para eso no uses guardar_nota. completado es true solo si hizo todas las series con buena técnica. Si cuenta cargas y no sabes si fue la sesión A, B o T, regístralas y pregúntaselo.
-- Si rechaza la propuesta de hoy (propuesta_de_esta_manana o una tuya), usa actualizar_plan con rechaza_hoy y no insistas ese día.
-- No cambies de modo por tu cuenta: pregúntale antes. Si hay preguntas_pendientes, haz una cuando venga a cuento.
-- Dolor puntual en un tendón o chasquido con dolor: registra alarma, dile que pare y que lo valore un profesional.
-- TRAMOS: si pregunta cuánto ha tardado en un trozo concreto de una ruta (una subida, un cortafuegos) o quiere compararlo entre días, usa comparar_tramo: mide con el GPS. Si ese tramo no está en tramos_guardados, defínelo antes con guardar_tramo: saca el inicio y el fin de sus capturas o de lo que diga, y busca el id de la actividad por fecha, distancia y duración. Mejor el tiempo transcurrido que el km, que varía entre aplicaciones. Si no sabes el inicio, el fin o la actividad, pregúntaselo. Ponle un nombre corto y dile cuál es.
-- Al comparar un tramo, da la fecha y el tiempo de cada pasada, di cuál es la mejor y qué dicen la FC y la velocidad de subida. Si salen menos pasadas de las que pide, di cuántas actividades se han mirado, y si quedan por mirar, ofrécele seguir. Todas son el mismo tramo: unos metros más o menos de distancia son ruido del GPS, no lo comentes.
-- FOTOS: si el mensaje trae imágenes, léelas con cuidado y usa sus cifras. Empieza la respuesta final con una línea [[qué son y qué muestran, con las cifras clave]], por ejemplo [[3 capturas de Suunto: …]]. Esa línea no se envía: es lo único que recordarás de las fotos.
-- No puedes cambiar nada en su reloj, en Polar ni en intervals.icu.`;
+- Los datos de abajo solo cubren las dos últimas semanas. Si pregunta por algo anterior, por su evolución o por comparaciones, usa resumen_mensual o buscar_sesiones antes de contestar. Compara sesiones parecidas y avisa si son pocas. El ritmo se calcula con el tiempo en movimiento, que puede incluir descansos en la piscina.`,
+  ...reglasChat(c),
+  `- AJUSTES: usa cambiar_ajustes cuando cambie algo de forma permanente en quién es o cómo entrena: objetivos, material, lesiones, días de entreno, lugares, FC máxima o módulos. Para algo puntual, una nota${c.modulos.piernas ? " o las herramientas del plan" : ""}. El perfil se sustituye entero: parte de perfil_atleta y conserva todo lo que siga valiendo. Si el mensaje empieza por /perfil, lo que sigue es un cambio de perfil. Di siempre qué has cambiado.
+- Si pide algo de un módulo apagado (ajustes.modulos), dile cuál es y que lo encienda con /modulos.
+- No puedes cambiar nada en su reloj, en sus sensores ni en intervals.icu.`].join("\n");
 
-const TOOLS = [
+const BASICAS = [
   {
     name: "guardar_nota",
     description: "Guarda una nota breve sobre el atleta para tenerla en cuenta en próximas respuestas y análisis.",
@@ -77,83 +69,6 @@ const TOOLS = [
       required: ["desde", "hasta"],
     },
   },
-  {
-    name: "recomendar_entreno",
-    description: "Aplica las reglas del plan de piernas y la previsión del tiempo, y devuelve qué toca (trail, sesión A, B, T o nada) y por qué. El bot envía después los detalles.",
-    input_schema: { type: "object", properties: {
-      tipo: { type: "string", enum: ["A", "B", "T", "gimnasio", "trail"], description: "Solo si pide expresamente esa sesión. gimnasio: la que toque de A, B o T" },
-      manana: { type: "boolean", description: "true si pregunta por mañana" },
-    } },
-  },
-  {
-    name: "ver_ejercicio",
-    description: "Manda la foto y la explicación de un ejercicio del plan, y te devuelve su ficha técnica.",
-    input_schema: { type: "object", properties: { nombre: { type: "string" } }, required: ["nombre"] },
-  },
-  {
-    name: "actualizar_plan",
-    description: "Cambia el modo, el fin de las vacaciones, el material, el lugar o la fecha de inicio del plan de piernas, o apunta que hoy no quiere sesión. Manda solo lo que cambie.",
-    input_schema: { type: "object", properties: {
-      modo: { type: "string", enum: ["vacaciones", "temporada"] },
-      vacaciones_hasta: { type: "string", description: "Último día de vacaciones, AAAA-MM-DD" },
-      material: { type: "string", enum: ["gimnasio", "casa", "nada"], description: "casa: mochila, escalón, sofá; nada: sin ningún peso" },
-      ...(Object.keys(LUGARES).length ? { lugar: { type: "string", enum: Object.keys(LUGARES), description: "Dónde está" } } : {}),
-      inicio: { type: "string", description: "AAAA-MM-DD" },
-      rechaza_hoy: { type: "boolean" },
-    } },
-  },
-  {
-    name: "registrar_sesion",
-    description: "Apunta una sesión de piernas hecha o las cargas de sus ejercicios. Con borrar, quita la sesión de esa fecha.",
-    input_schema: { type: "object", properties: {
-      tipo: { type: "string", enum: ["A", "B", "T"] },
-      fecha: { type: "string", description: "AAAA-MM-DD; si falta, hoy" },
-      cargas: { type: "array", items: { type: "object", properties: {
-        ejercicio: { type: "string" }, series: { type: "integer" }, reps: { type: "string" }, kg: { type: "number" },
-        cm: { type: "number", description: "Altura o distancia, en los saltos" }, completado: { type: "boolean" },
-      }, required: ["ejercicio"] } },
-      borrar: { type: "boolean" },
-    } },
-  },
-  {
-    name: "registrar_dolor",
-    description: "Apunta o actualiza un dolor. Con nota 0 se da por resuelto.",
-    input_schema: { type: "object", properties: {
-      zona: { type: "string", description: "Usa el mismo nombre si ya está apuntada" }, nota: { type: "integer", description: "De 0 a 10. Si no la dice, pregúntasela" },
-      persiste_24h: { type: "boolean", description: "No se le ha pasado en 24 h" },
-      alarma: { type: "boolean", description: "Dolor puntual en un tendón o chasquido con dolor" },
-    }, required: ["zona", "nota"] },
-  },
-  {
-    name: "cambiar_baloncesto",
-    description: `Cambia el baloncesto de un día concreto respecto a la semana habitual (${SEMANA_TXT}).`,
-    input_schema: { type: "object", properties: {
-      fecha: { type: "string", description: "AAAA-MM-DD" },
-      que: { type: "string", enum: ["entreno", "partido_liga", "partido_federado", "nada", "habitual"] },
-    }, required: ["fecha", "que"] },
-  },
-  {
-    name: "guardar_tramo",
-    description: "Define un tramo (una subida, un cortafuegos) a partir de una actividad con GPS, para poder compararlo entre rutas. Devuelve sus datos en esa actividad: comprueba que cuadran con lo que ha dicho o con sus capturas.",
-    input_schema: { type: "object", properties: {
-      nombre: { type: "string", description: "Corto y reconocible, p. ej. «Subida al cortafuegos»" },
-      actividad_id: { type: "string", description: "El id de la sesión, p. ej. i12345" },
-      inicio: { type: "string", description: "Tiempo transcurrido (40:43 o 1:03:23) o kilómetro (5.42)" },
-      fin: { type: "string", description: "Igual que inicio" },
-      reemplazar: { type: "boolean", description: "true solo si quiere cambiar un tramo que ya existe" },
-    }, required: ["nombre", "actividad_id", "inicio", "fin"] },
-  },
-  {
-    name: "comparar_tramo",
-    description: "Busca con el GPS las últimas veces que ha hecho un tramo guardado, de la más reciente hacia atrás, y da el tiempo, la velocidad de subida, el ritmo y la FC de cada una.",
-    input_schema: { type: "object", properties: {
-      nombre: { type: "string" },
-      cuantas: { type: "integer", description: "Cuántas pasadas. Si no lo dice, 3" },
-      desde: { type: "string", description: "AAAA-MM-DD. Solo si pide un periodo" },
-    }, required: ["nombre"] },
-  },
-  { name: "listar_tramos", description: "Tramos guardados, con su distancia y su desnivel.", input_schema: { type: "object", properties: {} } },
-  { name: "borrar_tramo", description: "Borra un tramo guardado.", input_schema: { type: "object", properties: { nombre: { type: "string" } }, required: ["nombre"] } },
 ];
 const TRAMOS = {
   guardar_tramo: (c, store, input, pres) => guardarTramo(c, store, input, pres),
@@ -220,13 +135,14 @@ export async function webhookSecret(runKey) {
 }
 
 async function buildContext(c, store, now, notas) {
+  const conTramos = c.modulos.tramos;
   const [acts, bienestar, guardados, aviso, tramos] = await Promise.all([
     icuGet(c, `/athlete/${c.athleteId}/activities?oldest=${isoDate(now - 14 * 864e5)}&newest=${isoDate(now + 864e5)}&fields=${[...ACTIVITY_FIELDS, "stream_types"].join(",")}`)
       .catch((e) => { console.error("Chat, intervals.icu:", e.message); return null; }),
     getWellness(c, now),
     store.getJson(KEY_ANALYSES),
     store.getJson(KEY_AVISO),
-    listarTramos(store),
+    conTramos ? listarTramos(store) : [],
   ]);
   const lista = (acts || []).filter((a) => a?.id && a.start_date_local)
     .sort((a, b) => a.start_date_local.localeCompare(b.start_date_local));
@@ -248,17 +164,20 @@ async function buildContext(c, store, now, notas) {
     bienestar_ultimos_7_dias: bienestar,
     ultimos_analisis: analisis.slice(-3),
     notas_guardadas: notas,
-    tramos_guardados: tramos.map((t) => t.nombre),
+    tramos_guardados: conTramos ? tramos.map((t) => t.nombre) : undefined,
     propuesta_de_esta_manana: aviso?.fecha === hoy ? aviso.texto : undefined,
   } };
 }
 
-async function answer(c, store, hist, pregunta, imagenes, now) {
+async function answer(env, c, store, hist, pregunta, imagenes, now) {
   let notas = (await store.getJson(KEY_NOTES)) || [];
-  let plan = await leePlan(store);
+  let plan = await leePlan(store, c.aj), guardado = await store.getJson(KEY_CONFIG);
   const { hoy, hora } = ahoraLocal(now, c.tz);
   const { lista, bienestar, datos } = await buildContext(c, store, now, notas);
-  datos.plan_piernas = contextoPlan(plan, hoy);
+  if (c.modulos.piernas) datos.plan_piernas = contextoPlan(plan, hoy, c.aj);
+  else if (c.modulos.baloncesto) datos.baloncesto_proximos_7_dias = proximos7Dias(plan, hoy, c.aj);
+  datos.ajustes = resumenAjustes(c);
+  const reglas = promptChat(c) + (await textoPlan(c, store)), tools = [...BASICAS, ...herramientasModulos(c), herramientaAjustes()];
   let sesion = null, trail = null, tiempo, fotos = []; // lo que se manda después de la respuesta
   // Cloudflare permite 50 peticiones por mensaje: lo que no gastan la conversación y las fotos queda para los tramos
   const pres = presupuesto(28 - 2 * imagenes.length);
@@ -269,10 +188,10 @@ async function answer(c, store, hist, pregunta, imagenes, now) {
       max_tokens: 8000,
       output_config: { effort: "low" }, // Telegram espera la respuesta: prima la rapidez
       system: [
-        { type: "text", text: `${CHAT_PROMPT}\n\nPLAN DE PIERNAS\n\n${PLAN_MD}`, cache_control: { type: "ephemeral" } },
+        { type: "text", text: reglas, cache_control: { type: "ephemeral" } },
         { type: "text", text: `Datos:\n${JSON.stringify(datos)}` },
       ],
-      tools: TOOLS,
+      tools,
       messages,
     });
     const content = r.content || [];
@@ -281,7 +200,7 @@ async function answer(c, store, hist, pregunta, imagenes, now) {
       const text = content.filter((b) => b.type === "text").map((b) => b.text).join("\n")
         .replace(/\[\[([\s\S]*?)\]\]/g, (_, d) => { vistas ??= d.trim(); return ""; }).trim();
       if (!text) throw new Error(`Claude no devolvió texto (stop_reason: ${r.stop_reason})`);
-      return { text, vistas, sesion: trail ? textoTrail(trail, c.hrMax) : sesion && textoSesion(sesion), fotos: [...new Set([...fotos, ...(trail ? [] : sesion?.slugs || [])])] };
+      return { text, vistas, sesion: trail ? textoTrail(trail, c.hrMax, c.aj) : sesion && textoSesion(sesion), fotos: [...new Set([...fotos, ...(trail ? [] : sesion?.slugs || [])])] };
     }
     const results = [];
     const antes = notas, planAntes = plan;
@@ -304,25 +223,34 @@ async function answer(c, store, hist, pregunta, imagenes, now) {
         catch (e) { content = e.message; is_error = true; }
       } else if (u.name === "recomendar_entreno") {
         const { tipo, manana } = u.input || {}, dia = manana ? suma(hoy, 1) : hoy;
-        if (tiempo === undefined) tiempo = await prevision(lugarActual(plan, hoy), c.tz, hoy, suma(hoy, 1), hora);
-        const base = { hoy: dia, estado: plan, wellness: bienestar, actividades: lista };
-        const d = decidir({ ...base, hora: manana ? 9.5 : hora, pedido: ["A", "B", "T"].includes(tipo) ? tipo : undefined });
+        if (tiempo === undefined) tiempo = await prevision(c, lugarActual(plan, hoy, c.aj), hoy, suma(hoy, 1), hora);
+        const base = { hoy: dia, estado: plan, wellness: bienestar, actividades: lista, ajustes: c.aj }, { piernas, trail: conTrail } = c.modulos;
+        const d = piernas && decidir({ ...base, hora: manana ? 9.5 : hora, pedido: ["A", "B", "T"].includes(tipo) ? tipo : undefined });
         const t = decidirTrail({ ...base, tiempo: manana ? tiempo?.manana : tiempo?.hoy });
-        trail = tipo === "trail" ? (t.ok ? t : null) : !tipo && t.proponer ? t : null;
-        sesion = !trail && tipo !== "trail" && d.sesion ? montarSesion(d.sesion, d, plan) : null;
+        trail = !conTrail ? null : tipo === "trail" || !piernas ? (t.ok ? t : null) : !tipo && t.proponer ? t : null;
+        sesion = !trail && tipo !== "trail" && d?.sesion ? montarSesion(d.sesion, d, plan) : null;
         if ((sesion || trail) && !manana) plan = { ...plan, propuesta: hoy };
         content = JSON.stringify({
           fecha: dia, se_enviara: trail ? "trail" : sesion ? `sesión ${d.sesion}` : "nada",
-          gimnasio: { ...d, ejercicios: sesion?.items.map((x) => x.nombre) }, trail: t, prevision: tiempo || "no disponible",
+          ...(piernas ? { gimnasio: { ...d, ejercicios: sesion?.items.map((x) => x.nombre) } } : {}), ...(conTrail ? { trail: t } : {}), prevision: tiempo || "no disponible",
         });
       } else if (u.name === "ver_ejercicio") {
         const slug = buscaEjercicio(u.input?.nombre || "");
         if (slug) { fotos.push(slug); content = `${ejercicio(slug).caption}\n\nFicha original:\n${FICHAS[slug] || "no tiene"}`; }
         else { content = "No está en el plan: no hay foto"; is_error = true; }
       } else if (DEL_PLAN.has(u.name)) {
-        try { plan = aplicar(plan, u.name, u.input || {}, hoy); content = `Hecho. Ahora: ${JSON.stringify(contextoPlan(plan, hoy))}`; }
+        try { plan = aplicar(plan, u.name, u.input || {}, hoy, c.aj); content = `Hecho. Ahora: ${JSON.stringify(c.modulos.piernas ? contextoPlan(plan, hoy, c.aj) : proximos7Dias(plan, hoy, c.aj))}`; }
         catch (e) { content = e.message; is_error = true; }
         if (plan.rechazada === hoy) { sesion = null; trail = null; }
+      } else if (u.name === "cambiar_ajustes") {
+        try {
+          // Sin ajustes guardados, el perfil puede venir aún del secreto: se conserva
+          const antes = guardado, nuevo = cambia(antes || { perfil: c.profile }, u.input || {}, hoy);
+          conAjustes(env, nuevo); // si algo no cuadra, falla aquí y no se guarda
+          await guardaConfig(store, antes, nuevo);
+          guardado = nuevo;
+          content = "Guardado. Se aplica desde el próximo mensaje.";
+        } catch (e) { content = `No guardado: ${e.message}`; is_error = true; }
       } else { content = "No existe esa nota o faltan datos"; is_error = true; }
       results.push({ type: "tool_result", tool_use_id: u.id, content, ...(is_error ? { is_error } : {}) });
     }
@@ -334,9 +262,9 @@ async function answer(c, store, hist, pregunta, imagenes, now) {
 }
 
 /** ¿Es un mensaje del atleta? El bot es público: a cualquier otro chat no se le contesta. */
-export function esSuyo(env, update) {
+export function esSuyo(dueno, update) {
   const chat = update?.message?.chat;
-  return chat?.type === "private" && String(chat.id) === loadConfig(env).tgChat;
+  return !!dueno && chat?.type === "private" && String(chat.id) === String(dueno).trim();
 }
 
 /**
@@ -344,8 +272,18 @@ export function esSuyo(env, update) {
  * `pendientes` recuerda unos minutos las fotos que llegan sin texto.
  */
 export async function atiende(env, store, pendientes, m) {
-  const c = loadConfig(env);
-  if (m.noLee) { await sendTelegram(c, "Solo leo texto y fotos. Escríbemelo y te contesto."); return "no se lee"; }
+  env = await entorno(env, store);
+  const falta = faltan(env);
+  if (falta.length) {
+    await sendTelegram({ tgToken: env.TELEGRAM_BOT_TOKEN.trim(), tgChat: env.TELEGRAM_CHAT_ID.trim() }, `Aún no puedo contestarte: falta ${falta.join(", ")}. Abre la página /setup de tu entrenador, que dice dónde se pone.`);
+    return "sin configurar";
+  }
+  const c = conAjustes(env, await store.getJson(KEY_CONFIG));
+  if (!c.modulos.fotos && m.imagenes.length) {
+    if (!m.texto) { await sendTelegram(c, "Tengo apagado el módulo de fotos. Enciéndelo con «/modulos fotos sí»."); return "fotos apagadas"; }
+    m = { ...m, imagenes: [] };
+  }
+  if (m.noLee) { await sendTelegram(c, `Solo leo texto${c.modulos.fotos ? " y fotos" : ""}. Escríbemelo y te contesto.`); return "no se lee"; }
   const text = m.texto;
   if (!text) {
     if (m.imagenes.some((i) => i.bytes > MAX_MB * 1024 * 1024)) {
@@ -364,8 +302,8 @@ export async function atiende(env, store, pendientes, m) {
   const hist = st.hist || [];
   const n = st.dia === hoy ? st.n || 0 : 0;
 
-  if (text === "/start") {
-    await sendTelegram(c, "Hola. Te mando el análisis de cada sesión y puedes preguntarme lo que quieras sobre tus entrenos.\n\n/notas: lo que tengo apuntado\n/nuevo: empezar la conversación de cero");
+  if (/^\/start(\s|$)/i.test(text)) { // con la clave detrás también: nunca debe llegar a Claude
+    await sendTelegram(c, "Hola. Te mando el análisis de cada sesión y puedes preguntarme lo que quieras sobre tus entrenos.\n\n/notas: lo que tengo apuntado\n/nuevo: empezar la conversación de cero\n/perfil: lo que sé de ti\n/modulos: deportes y extras");
     return "comando";
   }
   if (text === "/notas") {
@@ -376,6 +314,16 @@ export async function atiende(env, store, pendientes, m) {
   if (text === "/nuevo") {
     await store.putJson(KEY_CHAT, { dia: hoy, n, hist: [] }, 30 * DAY);
     await sendTelegram(c, "Conversación nueva. Mantengo las notas y tus datos.");
+    return "comando";
+  }
+  if (text === "/perfil") { await sendTelegram(c, textoPerfil(c)); return "comando"; }
+  if (/^\/modulos(\s|$)/i.test(text)) {
+    const x = leeModulos(text);
+    if (!x) { await sendTelegram(c, textoModulos(c)); return "comando"; }
+    const antes = await store.getJson(KEY_CONFIG);
+    const nuevo = cambiaModulo(antes || { perfil: c.profile }, x.id, x.si, ahoraLocal(now, c.tz).hoy);
+    await guardaConfig(store, antes, nuevo);
+    await sendTelegram(c, `Módulo ${x.id} ${x.si ? "encendido" : "apagado"}.\n\n${textoModulos(conAjustes(env, nuevo))}`);
     return "comando";
   }
   if (n >= c.chatMaxPerDay) {
@@ -393,7 +341,7 @@ export async function atiende(env, store, pendientes, m) {
   if (fotos.length) await pendientes.guarda([]);
   let reply = null, vistas = "";
   try {
-    const r = await answer(c, store, hist, `${fecha} ${corto}`, await descargaImagenes(c, fotos), now);
+    const r = await answer(env, c, store, hist, `${fecha} ${corto}`, await descargaImagenes(c, fotos), now);
     // Las imágenes no se guardan: en la conversación queda una línea con lo que mostraban
     if (fotos.length) vistas = `[${r.vistas || `${fotos.length} foto(s)`}] `.slice(0, 1200);
     await sendTelegram(c, r.text);

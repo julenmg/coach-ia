@@ -1,7 +1,10 @@
 // tiempo.js — Previsión para el trail (Open-Meteo, sin clave). Solo se le mandan las coordenadas del lugar.
-import { AJUSTES } from "./plan-datos.js";
 
-export const LUGARES = AJUSTES.lugares; // con `monte`, es un sitio donde proponer trail
+export const modulo = {
+  id: "tiempo", tipo: "extra", nombre: "Previsión", activo: true,
+  que: "mira el tiempo (Open-Meteo) en tus lugares antes de proponerte salir",
+};
+
 const HORAS_MIN = 3; // una ruta de 10-12 km con margen
 
 /** Mejor tramo seguido de horas buenas con luz, desde `hora`. */
@@ -37,9 +40,9 @@ export function analizaDia(r, fecha, hora = 0) {
 }
 
 /** { hoy, manana } o null si no hay previsión. */
-export async function prevision(lugar, tz, hoy, manana, hora) {
-  const l = LUGARES[lugar];
-  if (!l) return null;
+export async function prevision(c, lugar, hoy, manana, hora) {
+  const l = c.aj.lugares[lugar], { tz } = c;
+  if (!l || !c.modulos.tiempo) return null;
   try {
     const res = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${l.lat}&longitude=${l.lon}&hourly=temperature_2m,precipitation,precipitation_probability,wind_gusts_10m,weather_code&daily=sunrise,sunset&timezone=${encodeURIComponent(tz)}&past_days=1&forecast_days=3`, { signal: AbortSignal.timeout(8000) });
     if (!res.ok) throw new Error(String(res.status));

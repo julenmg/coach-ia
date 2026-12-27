@@ -2,7 +2,8 @@
 import assert from "node:assert/strict";
 import worker, { Buzon } from "../src/worker.js";
 import { webhookSecret } from "../src/chat.js";
-import { runCoach, MARKER, calendario } from "../src/coach.js";
+import { runCoach, MARKER } from "../src/coach.js";
+import { calendario } from "../src/fechas.js";
 
 const kv = new Map();
 const env = {

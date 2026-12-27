@@ -1,6 +1,6 @@
 // Prueba sin red de los tramos: una traza inventada en medio del Atlántico, con subida, bajada y camino paralelo.
 import assert from "node:assert/strict";
-import { borrarTramo, compararTramo, defineTramo, guardarTramo, leeMarca, leePista, listarTramos, pasadas, presupuesto, puedePasar } from "../src/tramos.js";
+import { borrarTramo, compararTramo, defineTramo, guardarTramo, leeMarca, leePista, listarTramos, pasadas, presupuesto, puedePasar } from "../src/extras/tramos.js";
 
 const LAT = 30, LON = -40, G = 111195, C = Math.cos((LAT * Math.PI) / 180);
 const alto = (x) => Math.max(0, Math.min(300, (x - 1000) * 0.3)); // sube 300 m entre x = 1000 y x = 2000

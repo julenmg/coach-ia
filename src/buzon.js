@@ -1,7 +1,7 @@
 // buzon.js — Durable Object que pone en fila los mensajes de Telegram.
 // Telegram no manda la segunda foto de un álbum hasta que se le contesta a la primera, y tras contestar un Worker
 // solo tiene 30 s. Aquí se guarda el mensaje, se contesta al momento y una alarma lo atiende con calma, de uno en uno.
-import { agrupa } from "./fotos.js";
+import { agrupa } from "./extras/fotos.js";
 import { atiende } from "./chat.js";
 import { kvStore } from "./store.js";
 

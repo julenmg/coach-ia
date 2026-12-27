@@ -1,0 +1,1831 @@
+{
+ "temporada": {
+  "2027-01-11": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-01-12": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 1 (Base) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 3×5 (descansa 2 min)\n• Single-leg hop landing (aguantar 2–3 s al caer): 2×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (descansa 2 min)\n• Romanian deadlift: 3×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s)\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nSi puedes medirlo, apunta tu salto vertical (CMJ), el mejor de 3 intentos: lo compararemos en la semana 12.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "https://w.example/movilidad-tobillo-pared.png",
+    "https://w.example/worlds-greatest-stretch.png",
+    "https://w.example/pogos.png",
+    "https://w.example/salto-a-caja.png",
+    "https://w.example/single-leg-hop-landing.png",
+    "https://w.example/sentadilla-goblet.png",
+    "https://w.example/split-squat-bulgaro.png",
+    "https://w.example/peso-muerto-rumano.png",
+    "https://w.example/nordico.png",
+    "https://w.example/elevacion-talon-una-pierna.png",
+    "https://w.example/tibial-raises.png",
+    "https://w.example/propiocepcion.png"
+   ]
+  },
+  "2027-01-13": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-14": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-15": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-16": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-17": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-18": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-01-19": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 2 (Base) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 3×5 (descansa 2 min)\n• Single-leg hop landing (aguantar 2–3 s al caer): 2×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (21 kg; descansa 2 min)\n• Romanian deadlift: 3×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s)\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:salto-a-caja.png",
+    "id:single-leg-hop-landing.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-01-20": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-21": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-22": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-23": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-24": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-25": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-01-26": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 3 (Base) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 3×5 (descansa 2 min)\n• Single-leg hop landing (aguantar 2–3 s al caer): 2×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (28 kg; descansa 2 min)\n• Romanian deadlift: 3×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s)\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:salto-a-caja.png",
+    "id:single-leg-hop-landing.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-01-27": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-28": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-29": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-30": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-31": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-01": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-02": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 4 (Base, descarga) · 45-55 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 2×5 (descansa 2 min)\n• Single-leg hop landing (aguantar 2–3 s al caer): 1×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 2×8 (descansa 90 s)\n• Split squat búlgaro: 2×8 por lado (35 kg; descansa 2 min)\n• Romanian deadlift: 2×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 2×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 2×12 por lado (descansa 60 s)\n• Tibial raises: 1×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 1×30 s por lado (descansa 30 s)\n\nClaves: es descarga: mismo peso, menos series y sin forzar. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:salto-a-caja.png",
+    "id:single-leg-hop-landing.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-03": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-04": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-05": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-06": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-07": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-08": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-09": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 5 (Carga) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Depth jump (30–40 cm, contacto mínimo con el suelo): 3×4 (descansa 3 min)\n• Salto vertical máximo (CMJ): 3×3 (descansa 2 min)\n• Lateral bound: 2×3 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla trasera, reserva de 2–3: 3×5 (descansa 3 min)\n• Split squat búlgaro con peso: 3×6 por lado (44 kg; descansa 2 min)\n• Hip thrust con barra: 3×8 (descansa 2 min)\n• Nórdico completo (con banda si no puedes subir): 3×4–6 (descansa 2–3 min)\n\nTendones\n• Elevación de talón con mochila o mancuerna: 3×10 por lado (descansa 60 s)\n• Tibial raises con carga: 2×12 (descansa 60 s)\n\nTobillo\n• Propiocepción con ojos cerrados: 2×30 s por lado (descansa 30 s)\n\nClaves: si completaste todo con buena técnica, sube un 5 %. Acaba cada serie pudiendo hacer 2-3 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "https://w.example/depth-jump.png",
+    "https://w.example/salto-vertical-cmj.png",
+    "https://w.example/lateral-bound.png",
+    "https://w.example/sentadilla-trasera.png",
+    "id:split-squat-bulgaro.png",
+    "https://w.example/hip-thrust.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-10": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-11": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-12": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-13": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-14": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-15": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-16": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 6 (Carga) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Depth jump (30–40 cm, contacto mínimo con el suelo): 3×4 (descansa 3 min)\n• Salto vertical máximo (CMJ): 3×3 (descansa 2 min)\n• Lateral bound: 2×3 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla trasera, reserva de 2–3: 3×5 (descansa 3 min)\n• Split squat búlgaro con peso: 3×6 por lado (51,5 kg; descansa 2 min)\n• Hip thrust con barra: 3×8 (descansa 2 min)\n• Nórdico completo (con banda si no puedes subir): 3×4–6 (descansa 2–3 min)\n\nTendones\n• Elevación de talón con mochila o mancuerna: 3×10 por lado (descansa 60 s)\n• Tibial raises con carga: 2×12 (descansa 60 s)\n\nTobillo\n• Propiocepción con ojos cerrados: 2×30 s por lado (descansa 30 s)\n\nClaves: si completaste todo con buena técnica, sube un 5 %. Acaba cada serie pudiendo hacer 2-3 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:depth-jump.png",
+    "id:salto-vertical-cmj.png",
+    "id:lateral-bound.png",
+    "id:sentadilla-trasera.png",
+    "id:split-squat-bulgaro.png",
+    "id:hip-thrust.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-17": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-18": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-19": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-20": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-21": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-22": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-23": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 7 (Carga) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Depth jump (30–40 cm, contacto mínimo con el suelo): 3×4 (descansa 3 min)\n• Salto vertical máximo (CMJ): 3×3 (descansa 2 min)\n• Lateral bound: 2×3 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla trasera, reserva de 2–3: 3×5 (descansa 3 min)\n• Split squat búlgaro con peso: 3×6 por lado (59 kg; descansa 2 min)\n• Hip thrust con barra: 3×8 (descansa 2 min)\n• Nórdico completo (con banda si no puedes subir): 3×4–6 (descansa 2–3 min)\n\nTendones\n• Elevación de talón con mochila o mancuerna: 3×10 por lado (descansa 60 s)\n• Tibial raises con carga: 2×12 (descansa 60 s)\n\nTobillo\n• Propiocepción con ojos cerrados: 2×30 s por lado (descansa 30 s)\n\nClaves: si completaste todo con buena técnica, sube un 5 %. Acaba cada serie pudiendo hacer 2-3 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:depth-jump.png",
+    "id:salto-vertical-cmj.png",
+    "id:lateral-bound.png",
+    "id:sentadilla-trasera.png",
+    "id:split-squat-bulgaro.png",
+    "id:hip-thrust.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-24": {
+   "textos": [],
+   "fotos": []
+  }
+ },
+ "vacaciones": {
+  "2027-01-11": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-12": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-13": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-14": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-15": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-16": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-17": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-18": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-19": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-20": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-21": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-22": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-23": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-24": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-25": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-26": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-27": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-28": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-29": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-30": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-31": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión T.\nMañana tienes baloncesto.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión T · semana 1 (Base) · 20 min\n\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• Wall sit isométrico (si molesta el tendón rotuliano, con la rodilla más abierta): 4×45 s\n• Elevación de talón lenta a una pierna: 3×12 por lado\n• Tibial raises: 2×15\n• Puente de glúteo a una pierna: 2×12 por lado\n• TKE con banda, de cara al anclaje (solo si tienes banda): 2×15 por lado\n• Propiocepción: 2×30 s por lado\n\nTodo lento y controlado, sin saltos.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "https://w.example/movilidad-tobillo-pared.png",
+    "https://w.example/wall-sit.png",
+    "https://w.example/elevacion-talon-una-pierna.png",
+    "https://w.example/tibial-raises.png",
+    "https://w.example/puente-gluteo-una-pierna.png",
+    "https://w.example/tke-banda.png",
+    "https://w.example/propiocepcion.png"
+   ]
+  },
+  "2027-02-01": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-02": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 1 (Base, descarga) · 45-55 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 2×5 (descansa 2 min)\n• Single-leg hop landing (aguantar 2–3 s al caer): 1×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 2×8 (descansa 90 s)\n• Split squat búlgaro: 2×8 por lado (40 kg; descansa 2 min)\n• Romanian deadlift: 2×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 2×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 2×12 por lado (descansa 60 s)\n• Tibial raises: 1×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 1×30 s por lado (descansa 30 s)\n\nClaves: es descarga: mismo peso, menos series y sin forzar. Los saltos, en fresco: si pierdes calidad, corta la serie.\nSi puedes medirlo, apunta tu salto vertical (CMJ), el mejor de 3 intentos: lo compararemos en la semana 12.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "https://w.example/worlds-greatest-stretch.png",
+    "https://w.example/pogos.png",
+    "https://w.example/salto-a-caja.png",
+    "https://w.example/single-leg-hop-landing.png",
+    "https://w.example/sentadilla-goblet.png",
+    "https://w.example/split-squat-bulgaro.png",
+    "https://w.example/peso-muerto-rumano.png",
+    "https://w.example/nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-03": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-04": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-05": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-06": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-07": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-08": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-09": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 2 (Base) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 3×5 (descansa 2 min)\n• Single-leg hop landing (aguantar 2–3 s al caer): 2×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (42 kg; descansa 2 min)\n• Romanian deadlift: 3×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s)\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:salto-a-caja.png",
+    "id:single-leg-hop-landing.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-10": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-11": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-12": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-13": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-14": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-15": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-16": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 3 (Base) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 3×5 (descansa 2 min)\n• Single-leg hop landing (aguantar 2–3 s al caer): 2×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (49 kg; descansa 2 min)\n• Romanian deadlift: 3×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s)\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:salto-a-caja.png",
+    "id:single-leg-hop-landing.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-17": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-18": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-19": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-20": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-21": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-22": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-23": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 4 (Base, descarga) · 45-55 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 2×5 (descansa 2 min)\n• Single-leg hop landing (aguantar 2–3 s al caer): 1×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 2×8 (descansa 90 s)\n• Split squat búlgaro: 2×8 por lado (56 kg; descansa 2 min)\n• Romanian deadlift: 2×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 2×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 2×12 por lado (descansa 60 s)\n• Tibial raises: 1×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 1×30 s por lado (descansa 30 s)\n\nClaves: es descarga: mismo peso, menos series y sin forzar. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:salto-a-caja.png",
+    "id:single-leg-hop-landing.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-24": {
+   "textos": [],
+   "fotos": []
+  }
+ },
+ "vuelta": {
+  "2027-01-11": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-12": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-13": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-14": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-15": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-16": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-17": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-18": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-19": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-20": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión T.\nMañana tienes baloncesto.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión T · semana 1 (Base) · 20 min\n\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• Wall sit isométrico (si molesta el tendón rotuliano, con la rodilla más abierta): 4×45 s\n• Elevación de talón lenta a una pierna: 3×12 por lado\n• Tibial raises: 2×15\n• Puente de glúteo a una pierna: 2×12 por lado\n• TKE con banda, de cara al anclaje (solo si tienes banda): 2×15 por lado\n• Propiocepción: 2×30 s por lado\n\nTodo lento y controlado, sin saltos.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "https://w.example/movilidad-tobillo-pared.png",
+    "https://w.example/wall-sit.png",
+    "https://w.example/elevacion-talon-una-pierna.png",
+    "https://w.example/tibial-raises.png",
+    "https://w.example/puente-gluteo-una-pierna.png",
+    "https://w.example/tke-banda.png",
+    "https://w.example/propiocepcion.png"
+   ]
+  },
+  "2027-01-21": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-22": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-23": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-24": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-25": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-26": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 1 (Base) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 3×5 (descansa 2 min)\n• Single-leg hop landing (aguantar 2–3 s al caer): 2×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (29 kg; descansa 2 min)\n• Romanian deadlift: 3×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s)\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nSi puedes medirlo, apunta tu salto vertical (CMJ), el mejor de 3 intentos: lo compararemos en la semana 12.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "https://w.example/worlds-greatest-stretch.png",
+    "https://w.example/pogos.png",
+    "https://w.example/salto-a-caja.png",
+    "https://w.example/single-leg-hop-landing.png",
+    "https://w.example/sentadilla-goblet.png",
+    "https://w.example/split-squat-bulgaro.png",
+    "https://w.example/peso-muerto-rumano.png",
+    "https://w.example/nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-01-27": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-01-28": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-29": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-30": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-31": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-01": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-02": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 2 (Base) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 3×5 (descansa 2 min)\n• Single-leg hop landing (aguantar 2–3 s al caer): 2×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (35 kg; descansa 2 min)\n• Romanian deadlift: 3×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s)\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:salto-a-caja.png",
+    "id:single-leg-hop-landing.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-03": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-04": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-05": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-06": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-07": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-08": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-09": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 3 (Base) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 3×5 (descansa 2 min)\n• Single-leg hop landing (aguantar 2–3 s al caer): 2×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (42 kg; descansa 2 min)\n• Romanian deadlift: 3×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s)\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:salto-a-caja.png",
+    "id:single-leg-hop-landing.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-10": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-11": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-12": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-13": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-14": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-15": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-16": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 4 (Base, descarga) · 45-55 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 2×5 (descansa 2 min)\n• Single-leg hop landing (aguantar 2–3 s al caer): 1×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 2×8 (descansa 90 s)\n• Split squat búlgaro: 2×8 por lado (49 kg; descansa 2 min)\n• Romanian deadlift: 2×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 2×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 2×12 por lado (descansa 60 s)\n• Tibial raises: 1×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 1×30 s por lado (descansa 30 s)\n\nClaves: es descarga: mismo peso, menos series y sin forzar. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:salto-a-caja.png",
+    "id:single-leg-hop-landing.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-17": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-18": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-19": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-20": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-21": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-22": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-23": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 5 (Carga) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Depth jump (30–40 cm, contacto mínimo con el suelo): 3×4 (descansa 3 min)\n• Salto vertical máximo (CMJ): 3×3 (descansa 2 min)\n• Lateral bound: 2×3 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla trasera, reserva de 2–3: 3×5 (descansa 3 min)\n• Split squat búlgaro con peso: 3×6 por lado (59 kg; descansa 2 min)\n• Hip thrust con barra: 3×8 (descansa 2 min)\n• Nórdico completo (con banda si no puedes subir): 3×4–6 (descansa 2–3 min)\n\nTendones\n• Elevación de talón con mochila o mancuerna: 3×10 por lado (descansa 60 s)\n• Tibial raises con carga: 2×12 (descansa 60 s)\n\nTobillo\n• Propiocepción con ojos cerrados: 2×30 s por lado (descansa 30 s)\n\nClaves: si completaste todo con buena técnica, sube un 5 %. Acaba cada serie pudiendo hacer 2-3 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "https://w.example/depth-jump.png",
+    "https://w.example/salto-vertical-cmj.png",
+    "https://w.example/lateral-bound.png",
+    "https://w.example/sentadilla-trasera.png",
+    "id:split-squat-bulgaro.png",
+    "https://w.example/hip-thrust.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-24": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  }
+ },
+ "casa": {
+  "2027-01-11": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-12": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-13": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-14": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-15": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-16": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-17": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-18": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-19": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-20": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-21": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-22": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-23": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-24": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-25": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-26": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-27": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-28": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-29": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-30": {
+   "textos": [
+    "Buenos días, Alex. Hoy hace bueno: te propongo monte.\n\nTrail por el valle · 10-12 km · suave\n\n• Tiempo: bueno de 10 a 17 h, 9 °C, rachas de hasta 20 km/h y 10 % de probabilidad de lluvia como mucho.\n• Ritmo: que puedas hablar, casi todo por debajo de 152 pulsaciones. Las subidas fuertes, andando; en las bajadas, pasos cortos.\n• Llevas al menos dos semanas sin correr en exterior: empieza por la distancia corta y, si las piernas pesan, recorta.\n• Lleva agua, cortavientos y el móvil cargado, y dile a alguien por dónde vas. Vuelve con luz.\n\nGrábalo en el reloj como trail running. Al día siguiente, nada de saltos ni pierna pesada.\n\nSi prefieres gimnasio, dímelo y te paso la sesión A. Las dos cosas el mismo día, no.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": []
+  },
+  "2027-01-31": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión T.\nMañana tienes baloncesto.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión T · semana 1 (Base) · 20 min\n\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• Wall sit isométrico (si molesta el tendón rotuliano, con la rodilla más abierta): 4×45 s\n• Elevación de talón lenta a una pierna: 3×12 por lado\n• Tibial raises: 2×15\n• Puente de glúteo a una pierna: 2×12 por lado\n• TKE con banda, de cara al anclaje (solo si tienes banda): 2×15 por lado\n• Propiocepción: 2×30 s por lado (sobre un cojín doblado, cuando lo domines)\n\nTodo lento y controlado, sin saltos.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "https://w.example/movilidad-tobillo-pared.png",
+    "https://w.example/wall-sit.png",
+    "https://w.example/elevacion-talon-una-pierna.png",
+    "https://w.example/tibial-raises.png",
+    "https://w.example/puente-gluteo-una-pierna.png",
+    "https://w.example/tke-banda.png",
+    "https://w.example/propiocepcion.png"
+   ]
+  },
+  "2027-02-01": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-02": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 1 (Base, descarga) · 45-55 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 2×5 (descansa 2 min; en un escalón o banco firme de 30–40 cm)\n• Single-leg hop landing (aguantar 2–3 s al caer): 1×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla con mochila cargada (baja en 4 s): 2×8 (descansa 90 s)\n• Split squat búlgaro: 2×8 por lado (40 kg; descansa 2 min)\n• Peso muerto rumano a una pierna con mochila: 2×8 por lado (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 2×4 (descansa 2 min; pies sujetos bajo el sofá y un cojín bajo las rodillas)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 2×12 por lado (descansa 60 s)\n• Tibial raises: 1×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 1×30 s por lado (descansa 30 s; sobre un cojín doblado, cuando lo domines)\n\nClaves: es descarga: mismo peso, menos series y sin forzar. Los saltos, en fresco: si pierdes calidad, corta la serie.\nSi puedes medirlo, apunta tu salto vertical (CMJ), el mejor de 3 intentos: lo compararemos en la semana 12.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "https://w.example/worlds-greatest-stretch.png",
+    "https://w.example/pogos.png",
+    "https://w.example/salto-a-caja.png",
+    "https://w.example/single-leg-hop-landing.png",
+    "https://w.example/sentadilla-goblet.png",
+    "https://w.example/split-squat-bulgaro.png",
+    "https://w.example/peso-muerto-rumano-una-pierna.png",
+    "https://w.example/nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-03": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-04": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-05": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-06": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-07": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-08": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-09": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 2 (Base) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 3×5 (descansa 2 min; en un escalón o banco firme de 30–40 cm)\n• Single-leg hop landing (aguantar 2–3 s al caer): 2×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla con mochila cargada (baja en 4 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (42 kg; descansa 2 min)\n• Peso muerto rumano a una pierna con mochila: 3×8 por lado (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min; pies sujetos bajo el sofá y un cojín bajo las rodillas)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s; sobre un cojín doblado, cuando lo domines)\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:salto-a-caja.png",
+    "id:single-leg-hop-landing.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano-una-pierna.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-10": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-11": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-12": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-13": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-14": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-15": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-16": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 3 (Base) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 3×5 (descansa 2 min; en un escalón o banco firme de 30–40 cm)\n• Single-leg hop landing (aguantar 2–3 s al caer): 2×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla con mochila cargada (baja en 4 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (49 kg; descansa 2 min)\n• Peso muerto rumano a una pierna con mochila: 3×8 por lado (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min; pies sujetos bajo el sofá y un cojín bajo las rodillas)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s; sobre un cojín doblado, cuando lo domines)\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:salto-a-caja.png",
+    "id:single-leg-hop-landing.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano-una-pierna.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-17": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-18": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-19": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-20": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-21": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-22": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-23": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 4 (Base, descarga) · 45-55 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 2×5 (descansa 2 min; en un escalón o banco firme de 30–40 cm)\n• Single-leg hop landing (aguantar 2–3 s al caer): 1×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla con mochila cargada (baja en 4 s): 2×8 (descansa 90 s)\n• Split squat búlgaro: 2×8 por lado (56 kg; descansa 2 min)\n• Peso muerto rumano a una pierna con mochila: 2×8 por lado (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 2×4 (descansa 2 min; pies sujetos bajo el sofá y un cojín bajo las rodillas)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 2×12 por lado (descansa 60 s)\n• Tibial raises: 1×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 1×30 s por lado (descansa 30 s; sobre un cojín doblado, cuando lo domines)\n\nClaves: es descarga: mismo peso, menos series y sin forzar. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:salto-a-caja.png",
+    "id:single-leg-hop-landing.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano-una-pierna.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-24": {
+   "textos": [],
+   "fotos": []
+  }
+ },
+ "nada": {
+  "2027-01-11": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 1 (Base) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 3×5 (descansa 2 min; en un escalón o banco firme de 30–40 cm)\n• Single-leg hop landing (aguantar 2–3 s al caer): 2×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla (baja en 4 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (descansa 2 min)\n• Peso muerto rumano a una pierna: 3×8 por lado (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min; pies sujetos bajo el sofá y un cojín bajo las rodillas)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s; sobre un cojín doblado, cuando lo domines)\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nSi puedes medirlo, apunta tu salto vertical (CMJ), el mejor de 3 intentos: lo compararemos en la semana 12.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "https://w.example/movilidad-tobillo-pared.png",
+    "https://w.example/worlds-greatest-stretch.png",
+    "https://w.example/pogos.png",
+    "https://w.example/salto-a-caja.png",
+    "https://w.example/single-leg-hop-landing.png",
+    "https://w.example/sentadilla-goblet.png",
+    "https://w.example/split-squat-bulgaro.png",
+    "https://w.example/peso-muerto-rumano-una-pierna.png",
+    "https://w.example/nordico.png",
+    "https://w.example/elevacion-talon-una-pierna.png",
+    "https://w.example/tibial-raises.png",
+    "https://w.example/propiocepcion.png"
+   ]
+  },
+  "2027-01-12": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-13": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión B.\nLa última sesión fuerte fue la A, hace 2 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión B · semana 1 (Base) · 45-55 min\n\n• Broad jump, al principio y solo si hay espacio: 3×4\n• Split squat búlgaro: 3×8 por lado\n• Step-up excéntrico (baja en 4 s): 3×8 por lado\n• Puente de glúteo a una pierna: 3×10\n• Wall sit isométrico: 3×45 s\n• Elevación de talón a una pierna: 3×12 por lado\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "https://w.example/broad-jump.png",
+    "id:split-squat-bulgaro.png",
+    "https://w.example/step-up-excentrico.png",
+    "https://w.example/puente-gluteo-una-pierna.png",
+    "https://w.example/wall-sit.png",
+    "id:elevacion-talon-una-pierna.png"
+   ]
+  },
+  "2027-01-14": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-15": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión T.\nYa has hecho las sesiones fuertes de esta semana.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión T · semana 1 (Base) · 20 min\n\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• Wall sit isométrico (si molesta el tendón rotuliano, con la rodilla más abierta): 4×45 s\n• Elevación de talón lenta a una pierna: 3×12 por lado\n• Tibial raises: 2×15\n• Puente de glúteo a una pierna: 2×12 por lado\n• TKE con banda, de cara al anclaje (solo si tienes banda): 2×15 por lado\n• Propiocepción: 2×30 s por lado (sobre un cojín doblado, cuando lo domines)\n\nTodo lento y controlado, sin saltos.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:wall-sit.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:puente-gluteo-una-pierna.png",
+    "https://w.example/tke-banda.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-01-16": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-17": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-18": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la B, hace 5 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 2 (Base) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 3×5 (descansa 2 min; en un escalón o banco firme de 30–40 cm)\n• Single-leg hop landing (aguantar 2–3 s al caer): 2×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla (baja en 4 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (descansa 2 min)\n• Peso muerto rumano a una pierna: 3×8 por lado (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min; pies sujetos bajo el sofá y un cojín bajo las rodillas)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s; sobre un cojín doblado, cuando lo domines)\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:salto-a-caja.png",
+    "id:single-leg-hop-landing.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano-una-pierna.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-01-19": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-20": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión B.\nLa última sesión fuerte fue la A, hace 2 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión B · semana 2 (Base) · 45-55 min\n\n• Broad jump, al principio y solo si hay espacio: 3×4\n• Split squat búlgaro: 3×8 por lado\n• Step-up excéntrico (baja en 4 s): 3×8 por lado\n• Puente de glúteo a una pierna: 3×10\n• Wall sit isométrico: 3×45 s\n• Elevación de talón a una pierna: 3×12 por lado\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:broad-jump.png",
+    "id:split-squat-bulgaro.png",
+    "id:step-up-excentrico.png",
+    "id:puente-gluteo-una-pierna.png",
+    "id:wall-sit.png",
+    "id:elevacion-talon-una-pierna.png"
+   ]
+  },
+  "2027-01-21": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-22": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión T.\nYa has hecho las sesiones fuertes de esta semana.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión T · semana 2 (Base) · 20 min\n\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• Wall sit isométrico (si molesta el tendón rotuliano, con la rodilla más abierta): 4×45 s\n• Elevación de talón lenta a una pierna: 3×12 por lado\n• Tibial raises: 2×15\n• Puente de glúteo a una pierna: 2×12 por lado\n• TKE con banda, de cara al anclaje (solo si tienes banda): 2×15 por lado\n• Propiocepción: 2×30 s por lado (sobre un cojín doblado, cuando lo domines)\n\nTodo lento y controlado, sin saltos.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:wall-sit.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:puente-gluteo-una-pierna.png",
+    "id:tke-banda.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-01-23": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-24": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-25": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la B, hace 5 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 3 (Base) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 3×5 (descansa 2 min; en un escalón o banco firme de 30–40 cm)\n• Single-leg hop landing (aguantar 2–3 s al caer): 2×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla (baja en 4 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (descansa 2 min)\n• Peso muerto rumano a una pierna: 3×8 por lado (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min; pies sujetos bajo el sofá y un cojín bajo las rodillas)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s; sobre un cojín doblado, cuando lo domines)\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:salto-a-caja.png",
+    "id:single-leg-hop-landing.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano-una-pierna.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-01-26": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-27": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión B.\nLa última sesión fuerte fue la A, hace 2 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión B · semana 3 (Base) · 45-55 min\n\n• Broad jump, al principio y solo si hay espacio: 3×4\n• Split squat búlgaro: 3×8 por lado\n• Step-up excéntrico (baja en 4 s): 3×8 por lado\n• Puente de glúteo a una pierna: 3×10\n• Wall sit isométrico: 3×45 s\n• Elevación de talón a una pierna: 3×12 por lado\n\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:broad-jump.png",
+    "id:split-squat-bulgaro.png",
+    "id:step-up-excentrico.png",
+    "id:puente-gluteo-una-pierna.png",
+    "id:wall-sit.png",
+    "id:elevacion-talon-una-pierna.png"
+   ]
+  },
+  "2027-01-28": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-29": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión T.\nYa has hecho las sesiones fuertes de esta semana.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión T · semana 3 (Base) · 20 min\n\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• Wall sit isométrico (si molesta el tendón rotuliano, con la rodilla más abierta): 4×45 s\n• Elevación de talón lenta a una pierna: 3×12 por lado\n• Tibial raises: 2×15\n• Puente de glúteo a una pierna: 2×12 por lado\n• TKE con banda, de cara al anclaje (solo si tienes banda): 2×15 por lado\n• Propiocepción: 2×30 s por lado (sobre un cojín doblado, cuando lo domines)\n\nTodo lento y controlado, sin saltos.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:wall-sit.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:puente-gluteo-una-pierna.png",
+    "id:tke-banda.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-01-30": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-31": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-01": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-02": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la B, hace 6 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 4 (Base, descarga) · 45-55 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Salto a caja baja (30 cm): 2×5 (descansa 2 min; en un escalón o banco firme de 30–40 cm)\n• Single-leg hop landing (aguantar 2–3 s al caer): 1×4 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla (baja en 4 s): 2×8 (descansa 90 s)\n• Split squat búlgaro: 2×8 por lado (descansa 2 min)\n• Peso muerto rumano a una pierna: 2×8 por lado (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 2×4 (descansa 2 min; pies sujetos bajo el sofá y un cojín bajo las rodillas)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 2×12 por lado (descansa 60 s)\n• Tibial raises: 1×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 1×30 s por lado (descansa 30 s; sobre un cojín doblado, cuando lo domines)\n\nClaves: es descarga: mismo peso, menos series y sin forzar. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:salto-a-caja.png",
+    "id:single-leg-hop-landing.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano-una-pierna.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-03": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-04": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-05": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-06": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-07": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-08": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-09": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 5 (Carga) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Depth jump (30–40 cm, contacto mínimo con el suelo): 3×4 (descansa 3 min; en un escalón o banco firme de 30–40 cm)\n• Salto vertical máximo (CMJ): 3×3 (descansa 2 min)\n• Lateral bound: 2×3 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla (baja en 4 s): 3×5 (descansa 3 min)\n• Split squat búlgaro: 3×6 por lado (descansa 2 min)\n• Puente de glúteo a una pierna con los hombros en el sofá: 3×8 por lado (descansa 2 min)\n• Nórdico completo (con banda si no puedes subir): 3×4–6 (descansa 2–3 min; pies sujetos bajo el sofá y un cojín bajo las rodillas)\n\nTendones\n• Elevación de talón: 3×10 por lado (descansa 60 s)\n• Tibial raises: 2×12 (descansa 60 s)\n\nTobillo\n• Propiocepción con ojos cerrados: 2×30 s por lado (descansa 30 s; sobre un cojín doblado, cuando lo domines)\n\nClaves: si completaste todo con buena técnica, sube un 5 %. Acaba cada serie pudiendo hacer 2-3 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "https://w.example/depth-jump.png",
+    "https://w.example/salto-vertical-cmj.png",
+    "https://w.example/lateral-bound.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:puente-gluteo-una-pierna.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-10": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-11": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-12": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-13": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-14": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-15": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-16": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 6 (Carga) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Depth jump (30–40 cm, contacto mínimo con el suelo): 3×4 (descansa 3 min; en un escalón o banco firme de 30–40 cm)\n• Salto vertical máximo (CMJ): 3×3 (descansa 2 min)\n• Lateral bound: 2×3 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla (baja en 4 s): 3×5 (descansa 3 min)\n• Split squat búlgaro: 3×6 por lado (descansa 2 min)\n• Puente de glúteo a una pierna con los hombros en el sofá: 3×8 por lado (descansa 2 min)\n• Nórdico completo (con banda si no puedes subir): 3×4–6 (descansa 2–3 min; pies sujetos bajo el sofá y un cojín bajo las rodillas)\n\nTendones\n• Elevación de talón: 3×10 por lado (descansa 60 s)\n• Tibial raises: 2×12 (descansa 60 s)\n\nTobillo\n• Propiocepción con ojos cerrados: 2×30 s por lado (descansa 30 s; sobre un cojín doblado, cuando lo domines)\n\nClaves: si completaste todo con buena técnica, sube un 5 %. Acaba cada serie pudiendo hacer 2-3 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:depth-jump.png",
+    "id:salto-vertical-cmj.png",
+    "id:lateral-bound.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:puente-gluteo-una-pierna.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-17": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-18": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-19": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-20": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-21": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-02-22": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-23": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nLa última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 7 (Carga) · 55-65 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n• Pogos (saltitos rápidos de tobillo con la rodilla casi recta): 2×15\n• Dos series de aproximación del primer ejercicio de fuerza\n\nSaltos\n• Depth jump (30–40 cm, contacto mínimo con el suelo): 3×4 (descansa 3 min; en un escalón o banco firme de 30–40 cm)\n• Salto vertical máximo (CMJ): 3×3 (descansa 2 min)\n• Lateral bound: 2×3 por lado (descansa 90 s)\n\nFuerza\n• Sentadilla (baja en 4 s): 3×5 (descansa 3 min)\n• Split squat búlgaro: 3×6 por lado (descansa 2 min)\n• Puente de glúteo a una pierna con los hombros en el sofá: 3×8 por lado (descansa 2 min)\n• Nórdico completo (con banda si no puedes subir): 3×4–6 (descansa 2–3 min; pies sujetos bajo el sofá y un cojín bajo las rodillas)\n\nTendones\n• Elevación de talón: 3×10 por lado (descansa 60 s)\n• Tibial raises: 2×12 (descansa 60 s)\n\nTobillo\n• Propiocepción con ojos cerrados: 2×30 s por lado (descansa 30 s; sobre un cojín doblado, cuando lo domines)\n\nClaves: si completaste todo con buena técnica, sube un 5 %. Acaba cada serie pudiendo hacer 2-3 más. Los saltos, en fresco: si pierdes calidad, corta la serie.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:pogos.png",
+    "id:depth-jump.png",
+    "id:salto-vertical-cmj.png",
+    "id:lateral-bound.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:puente-gluteo-una-pierna.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-24": {
+   "textos": [],
+   "fotos": []
+  }
+ },
+ "dolor": {
+  "2027-01-11": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor."
+   ],
+   "fotos": []
+  },
+  "2027-01-12": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nDolor de rodilla (5/10): sin saltos y con un 30 % menos de carga.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 1 (Base) · 45-55 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (descansa 2 min)\n• Romanian deadlift: 3×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s)\n\nHoy sin saltos y con un 30 % menos de carga. Si el dolor sube, para.\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Cómo va el dolor de rodilla, de 0 a 10?\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "https://w.example/movilidad-tobillo-pared.png",
+    "https://w.example/worlds-greatest-stretch.png",
+    "https://w.example/sentadilla-goblet.png",
+    "https://w.example/split-squat-bulgaro.png",
+    "https://w.example/peso-muerto-rumano.png",
+    "https://w.example/nordico.png",
+    "https://w.example/elevacion-talon-una-pierna.png",
+    "https://w.example/tibial-raises.png",
+    "https://w.example/propiocepcion.png"
+   ]
+  },
+  "2027-01-13": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-14": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-15": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-16": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-17": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-18": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor.\n\n¿Cómo va el dolor de rodilla, de 0 a 10?"
+   ],
+   "fotos": []
+  },
+  "2027-01-19": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nEl dolor de rodilla dura más de una semana: que lo vea un fisioterapeuta; dolor de rodilla (5/10): sin saltos y con un 30 % menos de carga; la última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 2 (Base) · 45-55 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (14,5 kg; descansa 2 min)\n• Romanian deadlift: 3×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s)\n\nHoy sin saltos y con un 30 % menos de carga. Si el dolor sube, para.\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Cómo va el dolor de rodilla, de 0 a 10?\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-01-20": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-21": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-22": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-23": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-24": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-25": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor.\n\n¿Cómo va el dolor de rodilla, de 0 a 10?"
+   ],
+   "fotos": []
+  },
+  "2027-01-26": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nEl dolor de rodilla dura más de una semana: que lo vea un fisioterapeuta; dolor de rodilla (5/10): sin saltos y con un 30 % menos de carga; la última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 3 (Base) · 45-55 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 3×8 (descansa 90 s)\n• Split squat búlgaro: 3×8 por lado (19,5 kg; descansa 2 min)\n• Romanian deadlift: 3×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 3×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 3×12 por lado (descansa 60 s)\n• Tibial raises: 2×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 2×30 s por lado (descansa 30 s)\n\nHoy sin saltos y con un 30 % menos de carga. Si el dolor sube, para.\nClaves: baja lento, en 3-4 s, y acaba cada serie pudiendo hacer 3-4 más.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Cómo va el dolor de rodilla, de 0 a 10?\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-01-27": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-28": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-29": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-30": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-01-31": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-01": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor.\n\n¿Cómo va el dolor de rodilla, de 0 a 10?"
+   ],
+   "fotos": []
+  },
+  "2027-02-02": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nEl dolor de rodilla dura más de una semana: que lo vea un fisioterapeuta; dolor de rodilla (5/10): sin saltos y con un 30 % menos de carga; la última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 4 (Base, descarga) · 45-55 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n\nFuerza\n• Sentadilla goblet (baja en 3 s): 2×8 (descansa 90 s)\n• Split squat búlgaro: 2×8 por lado (24,5 kg; descansa 2 min)\n• Romanian deadlift: 2×8 (descansa 90 s)\n• Nórdico excéntrico (baja en 4–6 s): 2×4 (descansa 2 min)\n\nTendones\n• Elevación de talón a una pierna (sube en 1 s, baja en 3–4 s): 2×12 por lado (descansa 60 s)\n• Tibial raises: 1×15 (descansa 60 s)\n\nTobillo\n• Propiocepción: ojos abiertos y, cuando lo domines, cerrados: 1×30 s por lado (descansa 30 s)\n\nHoy sin saltos y con un 30 % menos de carga. Si el dolor sube, para.\nClaves: es descarga: mismo peso, menos series y sin forzar.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Cómo va el dolor de rodilla, de 0 a 10?\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:sentadilla-goblet.png",
+    "id:split-squat-bulgaro.png",
+    "id:peso-muerto-rumano.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-03": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-04": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-05": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-06": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-07": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-08": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor.\n\n¿Cómo va el dolor de rodilla, de 0 a 10?"
+   ],
+   "fotos": []
+  },
+  "2027-02-09": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nEl dolor de rodilla dura más de una semana: que lo vea un fisioterapeuta; dolor de rodilla (5/10): sin saltos y con un 30 % menos de carga; la última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 5 (Carga) · 45-55 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n\nFuerza\n• Sentadilla trasera, reserva de 2–3: 3×5 (descansa 3 min)\n• Split squat búlgaro con peso: 3×6 por lado (29,5 kg; descansa 2 min)\n• Hip thrust con barra: 3×8 (descansa 2 min)\n• Nórdico completo (con banda si no puedes subir): 3×4–6 (descansa 2–3 min)\n\nTendones\n• Elevación de talón con mochila o mancuerna: 3×10 por lado (descansa 60 s)\n• Tibial raises con carga: 2×12 (descansa 60 s)\n\nTobillo\n• Propiocepción con ojos cerrados: 2×30 s por lado (descansa 30 s)\n\nHoy sin saltos y con un 30 % menos de carga. Si el dolor sube, para.\nClaves: si completaste todo con buena técnica, sube un 5 %. Acaba cada serie pudiendo hacer 2-3 más.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Cómo va el dolor de rodilla, de 0 a 10?\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "https://w.example/sentadilla-trasera.png",
+    "id:split-squat-bulgaro.png",
+    "https://w.example/hip-thrust.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-10": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-11": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-12": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-13": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-14": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-15": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor.\n\n¿Cómo va el dolor de rodilla, de 0 a 10?"
+   ],
+   "fotos": []
+  },
+  "2027-02-16": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nEl dolor de rodilla dura más de una semana: que lo vea un fisioterapeuta; dolor de rodilla (5/10): sin saltos y con un 30 % menos de carga; la última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 6 (Carga) · 45-55 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n\nFuerza\n• Sentadilla trasera, reserva de 2–3: 3×5 (descansa 3 min)\n• Split squat búlgaro con peso: 3×6 por lado (34,5 kg; descansa 2 min)\n• Hip thrust con barra: 3×8 (descansa 2 min)\n• Nórdico completo (con banda si no puedes subir): 3×4–6 (descansa 2–3 min)\n\nTendones\n• Elevación de talón con mochila o mancuerna: 3×10 por lado (descansa 60 s)\n• Tibial raises con carga: 2×12 (descansa 60 s)\n\nTobillo\n• Propiocepción con ojos cerrados: 2×30 s por lado (descansa 30 s)\n\nHoy sin saltos y con un 30 % menos de carga. Si el dolor sube, para.\nClaves: si completaste todo con buena técnica, sube un 5 %. Acaba cada serie pudiendo hacer 2-3 más.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Cómo va el dolor de rodilla, de 0 a 10?\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:sentadilla-trasera.png",
+    "id:split-squat-bulgaro.png",
+    "id:hip-thrust.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-17": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-18": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-19": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-20": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-21": {
+   "textos": [],
+   "fotos": []
+  },
+  "2027-02-22": {
+   "textos": [
+    "Buenos días, Alex.\n\nNo me llega ningún baloncesto desde hace más de 5 días. ¿Estáis en un parón? Si quieres, paso el plan al modo vacaciones. Si has jugado, sincroniza el sensor.\n\n¿Cómo va el dolor de rodilla, de 0 a 10?"
+   ],
+   "fotos": []
+  },
+  "2027-02-23": {
+   "textos": [
+    "Buenos días, Alex. Hoy te propongo la sesión A.\nEl dolor de rodilla dura más de una semana: que lo vea un fisioterapeuta; dolor de rodilla (5/10): sin saltos y con un 30 % menos de carga; la última sesión fuerte fue la A, hace 7 días.\nEstado de hoy, bien: 7,8 h de sueño, HRV 60.\n\nSesión A · semana 7 (Carga) · 45-55 min\n\nCalentamiento\n• Movilidad de tobillo contra la pared: 2×10 por lado\n• World's greatest stretch: 4 por lado\n\nFuerza\n• Sentadilla trasera, reserva de 2–3: 3×5 (descansa 3 min)\n• Split squat búlgaro con peso: 3×6 por lado (39 kg; descansa 2 min)\n• Hip thrust con barra: 3×8 (descansa 2 min)\n• Nórdico completo (con banda si no puedes subir): 3×4–6 (descansa 2–3 min)\n\nTendones\n• Elevación de talón con mochila o mancuerna: 3×10 por lado (descansa 60 s)\n• Tibial raises con carga: 2×12 (descansa 60 s)\n\nTobillo\n• Propiocepción con ojos cerrados: 2×30 s por lado (descansa 30 s)\n\nHoy sin saltos y con un 30 % menos de carga. Si el dolor sube, para.\nClaves: si completaste todo con buena técnica, sube un 5 %. Acaba cada serie pudiendo hacer 2-3 más.\nGrábala en el reloj como entrenamiento de fuerza. Al acabar, cuéntame pesos, repeticiones y si te ha molestado algo.\n\n¿Cómo va el dolor de rodilla, de 0 a 10?\n\n¿Te va bien? Si hoy no, dímelo y no insisto."
+   ],
+   "fotos": [
+    "id:movilidad-tobillo-pared.png",
+    "id:worlds-greatest-stretch.png",
+    "id:sentadilla-trasera.png",
+    "id:split-squat-bulgaro.png",
+    "id:hip-thrust.png",
+    "id:nordico.png",
+    "id:elevacion-talon-una-pierna.png",
+    "id:tibial-raises.png",
+    "id:propiocepcion.png"
+   ]
+  },
+  "2027-02-24": {
+   "textos": [],
+   "fotos": []
+  }
+ }
+}

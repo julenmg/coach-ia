@@ -21,5 +21,14 @@
     "modo": "temporada",
     "lugar": "casa",
     "material": null
+  },
+  "modulos": {
+    "baloncesto": true,
+    "natacion": true,
+    "trail": true,
+    "piernas": true,
+    "tiempo": true,
+    "fotos": true,
+    "tramos": true
   }
 }

@@ -1,5 +1,5 @@
 // Alta única en Polar AccessLink: pide permiso en el navegador, registra tu usuario y
-// guarda el access token en .env. Requiere Node 20+.
+// guarda el access token en .env. Sin ordenador se hace igual en /polar/login, en la dirección del Worker.
 //
 // 1) Crea un cliente en https://admin.polaraccesslink.com
 //    con la URL de redirección  http://localhost:8080/callback
@@ -11,6 +11,7 @@
 import { createServer } from "node:http";
 import { randomUUID } from "node:crypto";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { polarAlta, polarAuthUrl } from "./src/polar.js";
 
 const [clientId, clientSecret, codeArg] = process.argv.slice(2);
 if (!clientId || !clientSecret) {
@@ -19,7 +20,8 @@ if (!clientId || !clientSecret) {
 }
 
 const state = randomUUID();
-const authUrl = `https://flow.polar.com/oauth2/authorization?response_type=code&client_id=${encodeURIComponent(clientId)}&state=${state}`;
+const VUELTA = "http://localhost:8080/callback";
+const authUrl = polarAuthUrl(clientId, VUELTA, state);
 
 function waitForCode() {
   return new Promise((resolve, reject) => {
@@ -49,38 +51,11 @@ if (!code) {
   }
 }
 
-const basic = Buffer.from(`${clientId}:${clientSecret}`).toString("base64");
-const tokRes = await fetch("https://polarremote.com/v2/oauth2/token", {
-  method: "POST",
-  headers: {
-    Authorization: `Basic ${basic}`,
-    "Content-Type": "application/x-www-form-urlencoded",
-    Accept: "application/json;charset=UTF-8",
-  },
-  body: new URLSearchParams({ grant_type: "authorization_code", code }),
-});
-const tok = await tokRes.json().catch(() => ({}));
-if (!tokRes.ok || !tok.access_token) {
-  console.error("❌ No se pudo obtener el token:", tokRes.status, tok.error || "");
-  console.error("Revisa el client ID y el secret, y vuelve a lanzar el script (el código solo vale una vez).");
-  process.exit(1);
-}
+let alta;
+try { alta = await polarAlta(clientId, clientSecret, VUELTA, code); }
+catch (e) { console.error(`❌ ${e.message}`); process.exit(1); }
 
-const reg = await fetch("https://www.polaraccesslink.com/v3/users", {
-  method: "POST",
-  headers: { Authorization: `Bearer ${tok.access_token}`, "Content-Type": "application/json", Accept: "application/json" },
-  body: JSON.stringify({ "member-id": `coach-ia-${tok.x_user_id}` }),
-});
-if (reg.status === 403) {
-  console.error("❌ 403: acepta los consentimientos obligatorios en https://account.polar.com y repite.");
-  process.exit(1);
-}
-if (!reg.ok && reg.status !== 409) { // 409 = ya estaba registrado
-  console.error("❌ Error registrando el usuario:", reg.status, await reg.text());
-  process.exit(1);
-}
-
-const line = `POLAR_ACCESS_TOKEN=${tok.access_token}`;
+const line = `POLAR_ACCESS_TOKEN=${alta.token}`;
 let env = existsSync(".env") ? readFileSync(".env", "utf8") : readFileSync(".env.example", "utf8");
 env = /^POLAR_ACCESS_TOKEN=.*$/m.test(env) ? env.replace(/^POLAR_ACCESS_TOKEN=.*$/m, () => line) : `${env.trimEnd()}\n${line}\n`;
 writeFileSync(".env", env);
